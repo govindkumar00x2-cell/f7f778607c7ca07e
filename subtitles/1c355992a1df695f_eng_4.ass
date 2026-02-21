@@ -1,0 +1,417 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:25.46,0:00:26.74,Default,,0,0,0,,SMP ELMORE
+Dialogue: 0,0:00:26.86,0:00:28.94,Default,,0,0,0,,Ayo, Teman-teman! Kita akan terlambat!
+Dialogue: 0,0:00:29.06,0:00:32.50,Default,,0,0,0,,Ingatkan aku lagi mengapa kita\Ndi sekolah pada hari Sabtu.
+Dialogue: 0,0:00:32.58,0:00:34.74,Default,,0,0,0,,{\an8}Kau bercanda? Ini Hari Klub.
+Dialogue: 0,0:00:34.82,0:00:36.58,Default,,0,0,0,,Cuma hari ini dalam seminggu\Naku bisa bersantai
+Dialogue: 0,0:00:36.66,0:00:37.98,Default,,0,0,0,,{\an8}dengan orang yang kusukai.
+Dialogue: 0,0:00:38.06,0:00:38.94,Default,,0,0,0,,- Apa?\N- Apa?
+Dialogue: 0,0:00:39.94,0:00:41.02,Default,,0,0,0,,Harus pergi!
+Dialogue: 0,0:00:41.10,0:00:42.18,Default,,0,0,0,,Oke...
+Dialogue: 0,0:00:42.26,0:00:43.70,Default,,0,0,0,,Ke sini pukul 17,00.
+Dialogue: 0,0:00:44.42,0:00:47.14,Default,,0,0,0,,Tetapi tunggu!\NTak ada klub yang bisa kukunjungi!
+Dialogue: 0,0:00:48.30,0:00:50.22,Default,,0,0,0,,Bu, sepertinya ini hari keberuntunganmu.
+Dialogue: 0,0:00:50.30,0:00:52.42,Default,,0,0,0,,Aku ikut denganmu\Nke Klub Manajemen Amarah-mu.
+Dialogue: 0,0:00:52.50,0:00:53.78,Default,,0,0,0,,Oh, manis sekali, Gumball,
+Dialogue: 0,0:00:53.86,0:00:56.30,Default,,0,0,0,,tapi di balik pintu ini,\Naku orang yang amat beda.
+Dialogue: 0,0:00:56.38,0:00:58.46,Default,,0,0,0,,Percayalah, kau tak mau melihat ini.
+Dialogue: 0,0:00:58.82,0:01:00.26,Default,,0,0,0,,Halo. Selamat datang di...
+Dialogue: 0,0:01:02.90,0:01:04.82,Default,,0,0,0,,Bisakah kalian jangan berisik?
+Dialogue: 0,0:01:04.90,0:01:06.50,Default,,0,0,0,,Kau yang jangan berisik!
+Dialogue: 0,0:01:06.58,0:01:08.70,Default,,0,0,0,,{\an8}Hei, Anais. Kau ikut klub apa?
+Dialogue: 0,0:01:08.78,0:01:11.82,Default,,0,0,0,,{\an8}- Klub Fisika.\N- Hari ini hari keberuntunganmu, karena...
+Dialogue: 0,0:01:11.90,0:01:13.10,Default,,0,0,0,,{\an8}Diam dulu.
+Dialogue: 0,0:01:13.18,0:01:15.58,Default,,0,0,0,,Kau tahu ada berbagai jenis kecerdasan?
+Dialogue: 0,0:01:15.70,0:01:16.62,Default,,0,0,0,,Ya.
+Dialogue: 0,0:01:16.70,0:01:18.18,Default,,0,0,0,,Rasanya kau tak punya satu pun.
+Dialogue: 0,0:01:18.26,0:01:20.18,Default,,0,0,0,,{\an8}- Aku tak paham.\N- Tepat.
+Dialogue: 0,0:01:20.30,0:01:22.66,Default,,0,0,0,,{\an8}Oh, ayolah! Biarkan aku masuk!
+Dialogue: 0,0:01:22.74,0:01:24.34,Default,,0,0,0,,{\an8}Jangan kuasai sendiri klub!
+Dialogue: 0,0:01:24.86,0:01:26.14,Default,,0,0,0,,{\an8}Baik.
+Dialogue: 0,0:01:26.98,0:01:29.06,Default,,0,0,0,,Ayah, bisa aku bergabung\Ndi Klub Fantasi-mu?
+Dialogue: 0,0:01:29.14,0:01:31.10,Default,,0,0,0,,Siapa di sana?
+Dialogue: 0,0:01:31.18,0:01:33.42,Default,,0,0,0,,- Ini aku, Gumball.\N- Apakah kau Orc?
+Dialogue: 0,0:01:33.50,0:01:35.22,Default,,0,0,0,,- Bukan.\N- Apakah kau kerdil?
+Dialogue: 0,0:01:35.30,0:01:36.90,Default,,0,0,0,,Tidak, aku putramu.
+Dialogue: 0,0:01:36.98,0:01:39.86,Default,,0,0,0,,Apa kau pembawa camilan gurih\Nuntuk orang tua?
+Dialogue: 0,0:01:39.94,0:01:41.06,Default,,0,0,0,,Apa? Tidak.
+Dialogue: 0,0:01:41.14,0:01:42.18,Default,,0,0,0,,Jika begitu, pergilah!
+Dialogue: 0,0:01:43.34,0:01:44.18,Default,,0,0,0,,Ada apa?
+Dialogue: 0,0:01:44.26,0:01:46.46,Default,,0,0,0,,Pasti ada klub untukku di suatu tempat.
+Dialogue: 0,0:01:46.54,0:01:48.34,Default,,0,0,0,,Kau bisa bergabung dengan klubku.
+Dialogue: 0,0:01:48.42,0:01:49.30,Default,,0,0,0,,Apa klubnya?
+Dialogue: 0,0:01:49.42,0:01:51.62,Default,,0,0,0,,Berenang tersinkronisasi!
+Dialogue: 0,0:01:58.18,0:02:00.54,Default,,0,0,0,,Kau jago,\Ntetapi aku bisa melakukannya lebih baik.
+Dialogue: 0,0:02:00.62,0:02:05.14,Default,,0,0,0,,Ini dia Lompatan Angsa Kecantikan Abadi!
+Dialogue: 0,0:02:19.70,0:02:21.78,Default,,0,0,0,,Jadi, seberapa anggun itu?
+Dialogue: 0,0:02:21.86,0:02:23.42,Default,,0,0,0,,Bung, kau tidak bisa berenang.
+Dialogue: 0,0:02:24.46,0:02:25.66,Default,,0,0,0,,Itu benar.
+Dialogue: 0,0:02:26.78,0:02:28.66,Default,,0,0,0,,Ada yang melihat celanaku?
+Dialogue: 0,0:02:29.90,0:02:31.18,Default,,0,0,0,,Ya!
+Dialogue: 0,0:02:31.26,0:02:33.10,Default,,0,0,0,,-{\i1} Touchdown!{\i0}\N- Baiklah!
+Dialogue: 0,0:02:33.26,0:02:34.38,Default,,0,0,0,,{\i1}Slam-dunk!{\i0}
+Dialogue: 0,0:02:34.46,0:02:36.50,Default,,0,0,0,,- Ya!\N- Ya!
+Dialogue: 0,0:02:36.58,0:02:38.58,Default,,0,0,0,,Hai. Apa ini Klub Sepak Bola?
+Dialogue: 0,0:02:38.66,0:02:39.66,Default,,0,0,0,,- Ya!\N- Ya!
+Dialogue: 0,0:02:39.74,0:02:41.30,Default,,0,0,0,,Aku melewatkan pertandingannya?
+Dialogue: 0,0:02:41.42,0:02:43.22,Default,,0,0,0,,Tidak, itu sedang berlangsung.
+Dialogue: 0,0:02:43.30,0:02:44.30,Default,,0,0,0,,Kenapa tak bermain?
+Dialogue: 0,0:02:44.38,0:02:46.22,Default,,0,0,0,,- Karena kami cadangan!\N- Tim cadangan!
+Dialogue: 0,0:02:46.30,0:02:47.98,Default,,0,0,0,,Keren. Jadi, bisakah aku bergabung?
+Dialogue: 0,0:02:48.06,0:02:50.50,Default,,0,0,0,,Aku tak tahu. Apakah kau cukup jantan?
+Dialogue: 0,0:02:50.58,0:02:53.50,Default,,0,0,0,,Aku? Aku setidaknya 50 persen laki-laki.
+Dialogue: 0,0:02:53.58,0:02:55.34,Default,,0,0,0,,Kalau begitu, ini handukmu.
+Dialogue: 0,0:02:55.42,0:02:56.38,Default,,0,0,0,,Terima kasih.
+Dialogue: 0,0:02:56.46,0:02:58.86,Default,,0,0,0,,Jadi... Apakah kalian pernah bermain?
+Dialogue: 0,0:02:58.94,0:03:01.66,Default,,0,0,0,,Tidak, kami hanya di sini\Ndan berlagak saja.
+Dialogue: 0,0:03:01.74,0:03:04.42,Default,,0,0,0,,Kalian hanya mandi,\Ndi sini mengenakan handuk,
+Dialogue: 0,0:03:04.54,0:03:05.74,Default,,0,0,0,,dan saling tos?
+Dialogue: 0,0:03:06.02,0:03:07.94,Default,,0,0,0,,Ada juga yang lainnya.
+Dialogue: 0,0:03:12.70,0:03:14.02,Default,,0,0,0,,Baiklah...
+Dialogue: 0,0:03:14.34,0:03:15.66,Default,,0,0,0,,Baiklah!
+Dialogue: 0,0:03:21.06,0:03:23.14,Default,,0,0,0,,Hei, Hector, apa pertandingannya usai?
+Dialogue: 0,0:03:23.22,0:03:25.62,Default,,0,0,0,,Ya. Kita kalah.
+Dialogue: 0,0:03:26.74,0:03:27.70,Default,,0,0,0,,Apa?
+Dialogue: 0,0:03:31.46,0:03:33.10,Default,,0,0,0,,BELAJAR\NTRAGEDI!
+Dialogue: 0,0:03:38.66,0:03:41.14,Default,,0,0,0,,Kenapa tak ada yang menginginkanku\Ndi klub mereka?
+Dialogue: 0,0:03:41.22,0:03:44.34,Default,,0,0,0,,Pasti tak ada hubungannya denganku,\Nbakatku, kecerdasanku,
+Dialogue: 0,0:03:44.42,0:03:46.18,Default,,0,0,0,,atau kekerenan umumku.
+Dialogue: 0,0:03:47.42,0:03:48.66,Default,,0,0,0,,Tahukah kau?
+Dialogue: 0,0:03:48.74,0:03:51.78,Default,,0,0,0,,Sayang sekali bagi tukang iri,\Nkarena akan kubuat klubku sendiri,
+Dialogue: 0,0:03:51.86,0:03:53.74,Default,,0,0,0,,dan kalian tak diundang!
+Dialogue: 0,0:03:53.82,0:03:57.62,Default,,0,0,0,,Baiklah, aku ingin menyambut semuanya\Ndi "Klub Gumball dari Gumball".
+Dialogue: 0,0:03:57.70,0:04:00.06,Default,,0,0,0,,Hal pertama: kehadiran.
+Dialogue: 0,0:04:01.46,0:04:02.38,Default,,0,0,0,,Cukup bagus.
+Dialogue: 0,0:04:02.46,0:04:05.26,Default,,0,0,0,,Sepertinya baru-baru ini\Nkita dikecewakan oleh
+Dialogue: 0,0:04:05.34,0:04:09.50,Default,,0,0,0,,anggota keluarga tertentu. Jadi, aku\Nmengusulkan sedikit latihan kepercayaan.
+Dialogue: 0,0:04:09.58,0:04:11.46,Default,,0,0,0,,Oke, jangan khawatir, Gumball.
+Dialogue: 0,0:04:11.54,0:04:15.30,Default,,0,0,0,,Tutup matamu, jatuhkan dirimu ke belakang,\Ndan seseorang akan menangkapmu.
+Dialogue: 0,0:04:16.34,0:04:18.18,Default,,0,0,0,,Aku agak takut, Gumball.
+Dialogue: 0,0:04:18.78,0:04:21.54,Default,,0,0,0,,Itu sebabnya disebut latihan kepercayaan.
+Dialogue: 0,0:04:21.66,0:04:22.74,Default,,0,0,0,,Ayolah, Bung.
+Dialogue: 0,0:04:24.26,0:04:25.30,Default,,0,0,0,,Baiklah.
+Dialogue: 0,0:04:30.78,0:04:33.50,Default,,0,0,0,,Semua yang mendukung pembubaran klub,\Nbilang, "Ya."
+Dialogue: 0,0:04:33.82,0:04:34.78,Default,,0,0,0,,Ya.
+Dialogue: 0,0:04:35.02,0:04:36.34,Default,,0,0,0,,Mosi dilaksanakan.
+Dialogue: 0,0:04:36.42,0:04:38.86,Default,,0,0,0,,Menyebalkan. Aku orang gagal.
+Dialogue: 0,0:04:38.94,0:04:41.86,Default,,0,0,0,,Andai ada klub bagi orang sepertiku\Nyang tak disukai siapa pun.
+Dialogue: 0,0:04:41.94,0:04:43.74,Default,,0,0,0,,Aku akan bergabung segera.
+Dialogue: 0,0:04:43.82,0:04:45.90,Default,,0,0,0,,Aku bahkan tak akan peduli\Ntentang apa itu.
+Dialogue: 0,0:04:53.86,0:04:55.62,Default,,0,0,0,,Ada apa ini?
+Dialogue: 0,0:04:55.74,0:04:58.58,Default,,0,0,0,,Tak usah mencari lagi, Sesama pecundang.
+Dialogue: 0,0:04:58.66,0:04:59.66,Default,,0,0,0,,Apa...
+Dialogue: 0,0:04:59.74,0:05:02.82,Default,,0,0,0,,Kita adalah yang tidak terpikirkan,\Nyang aneh.
+Dialogue: 0,0:05:02.90,0:05:05.50,Default,,0,0,0,,Perkenankan aku memperkenalkanmu kepada...
+Dialogue: 0,0:05:05.98,0:05:08.38,Default,,0,0,0,,Klub Tertolak!
+Dialogue: 0,0:05:08.50,0:05:10.02,Default,,0,0,0,,Selalu menerima anggota baru.
+Dialogue: 0,0:05:11.70,0:05:14.70,Default,,0,0,0,,Terima kasih. Aku putus asa,\Ntetapi tidak seputus asa itu.
+Dialogue: 0,0:05:14.78,0:05:16.98,Default,,0,0,0,,Tunggu! Kami sungguh butuh anggota baru.
+Dialogue: 0,0:05:17.06,0:05:18.66,Default,,0,0,0,,Kami bosan saling berbicara,
+Dialogue: 0,0:05:18.74,0:05:20.94,Default,,0,0,0,,kami menelepon jam berbicara\Nuntuk mengobrol.
+Dialogue: 0,0:05:21.02,0:05:23.58,Default,,0,0,0,,Jika mau, kau bisa jadi presiden kami\Natau lainnya.
+Dialogue: 0,0:05:23.66,0:05:26.30,Default,,0,0,0,,Atau, bahkan lebih baik, raja kami!
+Dialogue: 0,0:05:26.38,0:05:30.22,Default,,0,0,0,,Bayangkan ini: Gumball Waterson,\NRaja Kaum yang Ditolak!
+Dialogue: 0,0:05:32.70,0:05:35.50,Default,,0,0,0,,Apa? Raja Kaum yang Ditolak? Serius?
+Dialogue: 0,0:05:36.70,0:05:38.90,Default,,0,0,0,,Terima kasih, Kawan, tetapi "tidak".
+Dialogue: 0,0:05:39.66,0:05:40.94,Default,,0,0,0,,Raja orang tertolak.
+Dialogue: 0,0:05:41.98,0:05:43.46,Default,,0,0,0,,Dia menolak kita.
+Dialogue: 0,0:05:43.54,0:05:45.54,Default,,0,0,0,,Dan menertawakan kesepian kita.
+Dialogue: 0,0:05:45.66,0:05:49.86,Default,,0,0,0,,Kita lihat apakah dia masih terlalu bagus\Nuntuk kita saat kita selesai dengannya.
+Dialogue: 0,0:05:49.94,0:05:51.74,Default,,0,0,0,,Ke kendaraan orang aneh!
+Dialogue: 0,0:05:55.78,0:05:58.82,Default,,0,0,0,,Ditolak, bahkan oleh keluargaku sendiri!
+Dialogue: 0,0:05:58.90,0:06:00.86,Default,,0,0,0,,Dengar, Sayang, kau bukan bayi lagi.
+Dialogue: 0,0:06:00.94,0:06:02.98,Default,,0,0,0,,Kau harus dapat melakukan\Nsegalanya sendiri.
+Dialogue: 0,0:06:03.06,0:06:05.22,Default,,0,0,0,,Pasti ada klub yang menginginkanmu.
+Dialogue: 0,0:06:05.30,0:06:06.66,Default,,0,0,0,,Ya, Klub Orang Tertolak.
+Dialogue: 0,0:06:06.74,0:06:08.38,Default,,0,0,0,,Tetapi aku menolak dengan sopan.
+Dialogue: 0,0:06:10.90,0:06:12.42,Default,,0,0,0,,Oh, tidak apa-apa.
+Dialogue: 0,0:06:12.50,0:06:14.06,Default,,0,0,0,,Itu mendarat di sayur-sayuran.
+Dialogue: 0,0:06:14.98,0:06:16.26,Default,,0,0,0,,Kuenya!
+Dialogue: 0,0:06:16.34,0:06:17.70,Default,,0,0,0,,Ada DVD terikat padanya.
+Dialogue: 0,0:06:17.78,0:06:18.74,Default,,0,0,0,,PUTAR AKU
+Dialogue: 0,0:06:19.58,0:06:22.74,Default,,0,0,0,,{\i1}Salam, Gumball Watterson,{\i0}\N{\i1}dari sarang rahasia kami.{\i0}
+Dialogue: 0,0:06:22.82,0:06:24.30,Default,,0,0,0,,Bukankah itu cuma perpustakaan?
+Dialogue: 0,0:06:24.38,0:06:27.30,Default,,0,0,0,,- Masih ada lagi!\N{\i1}- Kau pikir kau terlalu hebat untuk kami?{\i0}
+Dialogue: 0,0:06:27.38,0:06:30.62,Default,,0,0,0,,{\i1}Sebentar lagi kau akan berubah pikiran{\i0}\N{\i1}saat kami mengunggah{\i0}
+Dialogue: 0,0:06:30.70,0:06:34.22,Default,,0,0,0,,{\i1}catatan sekolahmu yang memalukan{\i0}\N{\i1}dalam video web yang kau selenggarakan.{\i0}
+Dialogue: 0,0:06:34.78,0:06:37.90,Default,,0,0,0,,{\i1}Aku Gumball Watterson, dan IQ-ku{\i0}\N{\i1}lebih kecil dari ukuran sepatuku.{\i0}
+Dialogue: 0,0:06:37.98,0:06:39.54,Default,,0,0,0,,{\i1}Kupakai popok hingga 11 tahun,{\i0}
+Dialogue: 0,0:06:39.62,0:06:41.98,Default,,0,0,0,,{\i1}dan pernah dihukum{\i0}\N{\i1}sebab memanggil Nn. Simian, "Ibu".{\i0}
+Dialogue: 0,0:06:42.66,0:06:43.98,Default,,0,0,0,,Dia terlihat seperti kau!
+Dialogue: 0,0:06:44.06,0:06:46.22,Default,,0,0,0,,{\i1}Rencana balas dendam kami hampir selesai.{\i0}
+Dialogue: 0,0:06:46.30,0:06:48.86,Default,,0,0,0,,{\i1}Mengunggah. 10 menit hingga selesai.{\i0}
+Dialogue: 0,0:06:50.14,0:06:52.38,Default,,0,0,0,,{\i1}Dan... berhenti. Bagaimana aku?{\i0}\N{\i1}Cukup jahat?{\i0}
+Dialogue: 0,0:06:52.46,0:06:54.50,Default,,0,0,0,,Hebat. Sekarang para kutu buku menindasku.
+Dialogue: 0,0:06:54.58,0:06:56.46,Default,,0,0,0,,Kurasa kau mau aku menangani ini sendiri.
+Dialogue: 0,0:06:56.54,0:06:57.42,Default,,0,0,0,,Tidak.
+Dialogue: 0,0:06:57.50,0:07:00.62,Default,,0,0,0,,Jika mengganggu satu dari kita,\Nmereka berurusan dengan semua.
+Dialogue: 0,0:07:00.70,0:07:03.50,Default,,0,0,0,,Semuanya, masuk mobil.\NMasih ada waktu menghentikan mereka.
+Dialogue: 0,0:07:03.58,0:07:06.42,Default,,0,0,0,,Tetapi di mana\Ntempat persembunyian rahasia mereka?
+Dialogue: 0,0:07:06.50,0:07:09.10,Default,,0,0,0,,Di perpustakaan!
+Dialogue: 0,0:07:09.18,0:07:11.02,Default,,0,0,0,,SMP ELMORE
+Dialogue: 0,0:07:13.38,0:07:15.54,Default,,0,0,0,,Tidak! Terkunci!
+Dialogue: 0,0:07:15.62,0:07:17.18,Default,,0,0,0,,Reputasiku hancur!
+Dialogue: 0,0:07:17.26,0:07:18.46,Default,,0,0,0,,Tidak, belum.
+Dialogue: 0,0:07:18.54,0:07:20.06,Default,,0,0,0,,Cepat, buat aku marah.
+Dialogue: 0,0:07:21.02,0:07:23.86,Default,,0,0,0,,Kutimpa video pernikahan kita\Ndengan pertandingan gulat.
+Dialogue: 0,0:07:27.98,0:07:29.26,Default,,0,0,0,,Lanjutkan tanpaku!
+Dialogue: 0,0:07:30.22,0:07:33.38,Default,,0,0,0,,Aku di luar kendali!
+Dialogue: 0,0:07:35.38,0:07:37.54,Default,,0,0,0,,Jangan lewat!
+Dialogue: 0,0:07:37.62,0:07:41.58,Default,,0,0,0,,Kau membuat marah penyihir yang salah!\NAku level 40!
+Dialogue: 0,0:07:41.66,0:07:44.14,Default,,0,0,0,,Biarkan pertempuran dimulai!
+Dialogue: 0,0:07:45.62,0:07:47.50,Default,,0,0,0,,Hore! Aku jalan pertama.
+Dialogue: 0,0:07:47.58,0:07:49.82,Default,,0,0,0,,Pedang meteor!
+Dialogue: 0,0:07:51.54,0:07:53.82,Default,,0,0,0,,Dia jago, tetapi aku tak boleh kalah.
+Dialogue: 0,0:07:53.90,0:07:55.26,Default,,0,0,0,,Rudal ajaib!
+Dialogue: 0,0:07:56.26,0:07:59.30,Default,,0,0,0,,Dibelokkan oleh Perisai Zanthor!
+Dialogue: 0,0:08:01.58,0:08:02.86,Default,,0,0,0,,Mantra bebas!
+Dialogue: 0,0:08:02.94,0:08:05.90,Default,,0,0,0,,Pergilah tanpaku.\NAku terjebak dua putaran berikutnya.
+Dialogue: 0,0:08:07.46,0:08:09.98,Default,,0,0,0,,Ayolah! Komputer ada di depan!
+Dialogue: 0,0:08:11.26,0:08:12.38,Default,,0,0,0,,Awas!
+Dialogue: 0,0:08:18.90,0:08:21.42,Default,,0,0,0,,Santai. Itu hanya Bobert.\NAku bisa mengatasinya.
+Dialogue: 0,0:08:21.50,0:08:23.38,Default,,0,0,0,,Memulai mode tempur.
+Dialogue: 0,0:08:33.66,0:08:35.62,Default,,0,0,0,,Jangan khawatir. Aku atasi ini.
+Dialogue: 0,0:08:39.74,0:08:40.78,Default,,0,0,0,,Apa yang kau lakukan?
+Dialogue: 0,0:08:40.86,0:08:42.54,Default,,0,0,0,,Serahkan kepadaku. Putari saja dia.
+Dialogue: 0,0:08:42.62,0:08:44.14,Default,,0,0,0,,Kau yakin akan baik-baik saja?
+Dialogue: 0,0:08:44.22,0:08:48.06,Default,,0,0,0,,Jangan khawatir.\NKekuatan fisika tak pernah mengecewakanku!
+Dialogue: 0,0:09:00.50,0:09:01.58,Default,,0,0,0,,Komputernya!
+Dialogue: 0,0:09:01.66,0:09:03.10,Default,,0,0,0,,Ini peluang menghentikan unggahan.
+Dialogue: 0,0:09:03.18,0:09:04.94,Default,,0,0,0,,{\i1}Tiga puluh detik hingga selesai.{\i0}
+Dialogue: 0,0:09:05.02,0:09:05.94,Default,,0,0,0,,Ada penjaga!
+Dialogue: 0,0:09:11.58,0:09:13.26,Default,,0,0,0,,Orang itu terlihat berbahaya.
+Dialogue: 0,0:09:13.34,0:09:14.58,Default,,0,0,0,,Kita harus bagaimana?
+Dialogue: 0,0:09:14.66,0:09:16.18,Default,,0,0,0,,Serahkan kepadaku.
+Dialogue: 0,0:09:17.06,0:09:18.30,Default,,0,0,0,,Ayo, Berandal.
+Dialogue: 0,0:09:18.82,0:09:20.78,Default,,0,0,0,,Mari Menari.
+Dialogue: 0,0:09:27.62,0:09:28.66,Default,,0,0,0,,Anggun sekali
+Dialogue: 0,0:09:30.10,0:09:31.34,Default,,0,0,0,,Ritmenya...
+Dialogue: 0,0:09:31.42,0:09:33.06,Default,,0,0,0,,Harus... sinkron!
+Dialogue: 0,0:09:34.94,0:09:36.58,Default,,0,0,0,,Terima kasih, Kawan.
+Dialogue: 0,0:09:36.66,0:09:38.46,Default,,0,0,0,,{\an8}{\i1}Lima detik hingga selesai.{\i0}
+Dialogue: 0,0:09:38.54,0:09:40.82,Default,,0,0,0,,Ya! Reputasiku aman.
+Dialogue: 0,0:09:40.90,0:09:42.78,Default,,0,0,0,,{\an8}{\i1}Empat detik hingga selesai.{\i0}
+Dialogue: 0,0:09:43.66,0:09:44.50,Default,,0,0,0,,{\an8}{\i1}Tiga detik.{\i0}
+Dialogue: 0,0:09:45.54,0:09:46.86,Default,,0,0,0,,{\an8}{\i1}Dua detik.{\i0}
+Dialogue: 0,0:09:46.98,0:09:48.90,Default,,0,0,0,,{\an8}{\i1}Satu detik hingga selesai.{\i0}
+Dialogue: 0,0:09:51.66,0:09:53.26,Default,,0,0,0,,{\an8}{\i1}Pengunggahan selesai.{\i0}
+Dialogue: 0,0:09:53.62,0:09:55.10,Default,,0,0,0,,Tidak!
+Dialogue: 0,0:09:55.18,0:09:57.66,Default,,0,0,0,,{\i1}Mengirim ke semua kontak sekolah.{\i0}
+Dialogue: 0,0:09:57.74,0:10:00.02,Default,,0,0,0,,{\i1}Namaku Gumball Trisha Watterson.{\i0}
+Dialogue: 0,0:10:00.10,0:10:03.22,Default,,0,0,0,,{\i1}Tepat sekali,{\i0}\N{\i1}Trisha nama tengahku, dan aku lahir{\i0}
+Dialogue: 0,0:10:03.30,0:10:05.86,Default,,0,0,0,,{\i1}tanpa alis{\i0}\N{\i1}dan perlu menggambarnya setiap hari.{\i0}
+Dialogue: 0,0:10:05.94,0:10:07.74,Default,,0,0,0,,{\i1}Saat panas, bauku bagai daging olahan,{\i0}
+Dialogue: 0,0:10:07.82,0:10:09.62,Default,,0,0,0,,{\i1}dan guru tidak boleh mengungkitnya.{\i0}
+Dialogue: 0,0:10:09.70,0:10:11.90,Default,,0,0,0,,Aku punya masalah kelenjar\Nyang menyebabkan...
+Dialogue: 0,0:10:11.98,0:10:14.54,Default,,0,0,0,,Baik! Kalian menang.
+Dialogue: 0,0:10:14.62,0:10:15.86,Default,,0,0,0,,Aku bergabung dengan klub.
+Dialogue: 0,0:10:15.94,0:10:18.18,Default,,0,0,0,,Bercanda? Kau sudah melihat\Ncatatan sekolahmu?
+Dialogue: 0,0:10:18.26,0:10:20.10,Default,,0,0,0,,Kami putus asa, tapi tak seburuk itu.
+Dialogue: 0,0:10:21.38,0:10:22.50,Default,,0,0,0,,Bagus.
+Dialogue: 0,0:10:22.58,0:10:25.10,Default,,0,0,0,,Ditolak oleh Klub Tertolak.
+Dialogue: 0,0:10:26.34,0:10:29.06,Default,,0,0,0,,Itu reputasiku yang hancur sampai kuliah.
+Dialogue: 0,0:10:29.14,0:10:30.02,Default,,0,0,0,,Tidak.
+Dialogue: 0,0:10:30.10,0:10:33.06,Default,,0,0,0,,Aku membalas retasan server utama sekolah\Ndan mengalihkan email
+Dialogue: 0,0:10:33.14,0:10:34.30,Default,,0,0,0,,sebelum terkirim.
+Dialogue: 0,0:10:35.86,0:10:36.94,Default,,0,0,0,,Terima kasih.
+Dialogue: 0,0:10:37.02,0:10:39.06,Default,,0,0,0,,Jangan khawatir. Kami selalu ada untukmu.
+Dialogue: 0,0:10:39.14,0:10:42.74,Default,,0,0,0,,Kau bagian dari Klub Watterson... Trisha.
+Dialogue: 0,0:10:42.82,0:10:45.02,Default,,0,0,0,,Ya, dan ide bagus siapa itu?
+Dialogue: 0,0:10:45.10,0:10:47.06,Default,,0,0,0,,Ada masalah? Itu kependekan "Tristopher".
+Dialogue: 0,0:10:47.14,0:10:49.38,Default,,0,0,0,,Kukira kita sepakat dengan "Christopher".
+Dialogue: 0,0:10:49.46,0:10:52.42,Default,,0,0,0,,Christopher, Tristopher, sama saja, bukan?
+Dialogue: 0,0:10:52.58,0:10:54.62,Default,,0,0,0,,Jadi, apa yang kita lakukan\Nterhadap mereka?
+Dialogue: 0,0:10:54.70,0:10:56.90,Default,,0,0,0,,Hal yang baik untuk dilakukan adalah
+Dialogue: 0,0:10:56.98,0:10:59.22,Default,,0,0,0,,mengantar pulang dan mengadukan mereka.
+Dialogue: 0,0:11:01.06,0:11:01.98,Default,,0,0,0,,Tidak?
+Dialogue: 0,0:11:02.06,0:11:04.06,Default,,0,0,0,,Mau disemprot madu\Ndan diantar ke kandang
+Dialogue: 0,0:11:04.14,0:11:05.26,Default,,0,0,0,,beruang kebun binatang?
+Dialogue: 0,0:11:06.70,0:11:09.66,Default,,0,0,0,,Baik, mungkin kalian lebih suka diturunkan\Ntelanjang di mal?
+Dialogue: 0,0:11:13.74,0:11:15.62,Default,,0,0,0,,Semua yang mendukung, katakan, "Ya."
+Dialogue: 0,0:11:15.70,0:11:16.58,Default,,0,0,0,,- Ya!\N- Ya!
+Dialogue: 0,0:11:16.66,0:11:18.34,Default,,0,0,0,,Mosi dilaksanakan.
+Dialogue: 0,0:11:21.06,0:11:23.90,Default,,0,0,0,,TONGKAT SIHIR
+Dialogue: 0,0:11:29.78,0:11:32.58,Default,,0,0,0,,Makan siang adalah yang terbaik,\Nkarena kau sudah sarapan...
+Dialogue: 0,0:11:32.66,0:11:34.74,Default,,0,0,0,,Tetapi masih ada makan malam yang dinanti.
+Dialogue: 0,0:11:37.34,0:11:39.22,Default,,0,0,0,,Tongkat sihir plastik!
+Dialogue: 0,0:11:39.30,0:11:41.18,Default,,0,0,0,,- Bagus!\N- Bagus!
+Dialogue: 0,0:11:41.30,0:11:42.26,Default,,0,0,0,,Buatlah permintaan!
+Dialogue: 0,0:11:42.34,0:11:44.46,Default,,0,0,0,,Aku ingin memiliki enam mata.
+Dialogue: 0,0:11:47.94,0:11:50.34,Default,,0,0,0,,Satu, dua...
+Dialogue: 0,0:11:51.22,0:11:52.86,Default,,0,0,0,,Mungkin kau harus melambaikannya.
+Dialogue: 0,0:11:52.94,0:11:55.34,Default,,0,0,0,,Aku ingin Gumball memiliki enam mata.
+Dialogue: 0,0:11:55.94,0:11:57.66,Default,,0,0,0,,Satu...
+Dialogue: 0,0:11:57.74,0:11:59.34,Default,,0,0,0,,dua...
+Dialogue: 0,0:12:02.94,0:12:06.34,Default,,0,0,0,,- Tongkat sihir ini lemah.\N- Tongkat sihir?
+Dialogue: 0,0:12:08.50,0:12:09.70,Default,,0,0,0,,Bisakah kucoba?
+Dialogue: 0,0:12:09.78,0:12:10.94,Default,,0,0,0,,Tentu, tapi itu tak...
+Dialogue: 0,0:12:11.02,0:12:11.86,Default,,0,0,0,,Keren!
+Dialogue: 0,0:12:11.94,0:12:15.82,Default,,0,0,0,,Dengan ini, aku bisa membuat\Nsemua keinginanku menjadi kenyataan.
+Dialogue: 0,0:12:16.06,0:12:19.10,Default,,0,0,0,,{\an8}Keinginan pertamaku\Nadalah agar tongkat ini tidak berubah
+Dialogue: 0,0:12:19.18,0:12:21.82,Default,,0,0,0,,{\an8}menjadi penipu besar,\Nseperti tulang harapan bodoh itu!
+Dialogue: 0,0:12:21.90,0:12:22.94,Default,,0,0,0,,Tulang harapan apa?
+Dialogue: 0,0:12:23.02,0:12:26.50,Default,,0,0,0,,{\an8}Saat aku masih kecil seusiamu...
+Dialogue: 0,0:12:30.10,0:12:33.90,Default,,0,0,0,,Aku menginginkan\Nagar sosis terbang ke mulutku!
+Dialogue: 0,0:12:39.82,0:12:43.62,Default,,0,0,0,,Bu, aku meminta kepada tulang harapan,\Ntapi tak terjadi apa pun!
+Dialogue: 0,0:12:43.70,0:12:46.22,Default,,0,0,0,,Kau pikir itu akan menjadi kenyataan?
+Dialogue: 0,0:12:46.30,0:12:47.86,Default,,0,0,0,,Sihir itu tidak nyata.
+Dialogue: 0,0:12:48.94,0:12:52.70,Default,,0,0,0,,Maksudmu, itu... penipuan?
+Dialogue: 0,0:12:52.78,0:12:54.82,Default,,0,0,0,,Ya. Itu penipuan.
+Dialogue: 0,0:13:06.62,0:13:10.34,Default,,0,0,0,,{\i1}Dan aku tidak berhenti berteriak{\i0}\N{\i1}selama 15 tahun.{\i0}
+Dialogue: 0,0:13:20.70,0:13:23.90,Default,,0,0,0,,Aku tak pernah percaya\Nterhadap apa pun lagi.
+Dialogue: 0,0:13:23.98,0:13:25.62,Default,,0,0,0,,Tapi aku percaya ini akan berbeda.
+Dialogue: 0,0:13:25.70,0:13:29.10,Default,,0,0,0,,Sekarang, aku punya permintaan!
+Dialogue: 0,0:13:30.54,0:13:32.18,Default,,0,0,0,,Kau tahu apa artinya ini, Darwin.
+Dialogue: 0,0:13:32.26,0:13:35.02,Default,,0,0,0,,Kita harus pastikan semua keinginan Ayah\Nmenjadi kenyataan.
+Dialogue: 0,0:13:35.10,0:13:36.02,Default,,0,0,0,,Kenapa?
+Dialogue: 0,0:13:36.10,0:13:40.18,Default,,0,0,0,,Karena jika tidak, dia tak akan\Npernah bisa percaya terhadap apa pun lagi.
+Dialogue: 0,0:13:40.58,0:13:42.50,Default,,0,0,0,,Dan mungkin gila dan mulai berteriak.
+Dialogue: 0,0:13:42.58,0:13:45.30,Default,,0,0,0,,Kita harus memastikan\Ndia berpikir tongkat itu nyata.
+Dialogue: 0,0:13:45.38,0:13:46.58,Default,,0,0,0,,Ya!
+Dialogue: 0,0:13:50.66,0:13:54.34,Default,,0,0,0,,Aku ingin sosis terbang ke mulutku.
+Dialogue: 0,0:14:06.26,0:14:09.86,Default,,0,0,0,,Kurasa aku dan kau akan menjadi teman.
+Dialogue: 0,0:14:14.74,0:14:17.06,Default,,0,0,0,,Aku ingin wastafel sudah diperbaiki.
+Dialogue: 0,0:14:17.14,0:14:18.86,Default,,0,0,0,,Bagaimana memperbaiki wastafel?
+Dialogue: 0,0:14:18.94,0:14:20.06,Default,,0,0,0,,Aku tidak tahu.
+Dialogue: 0,0:14:23.62,0:14:26.58,Default,,0,0,0,,Cepat! Tn. Ayah akan tahu\Ntongkatnya tidak nyata!
+Dialogue: 0,0:14:51.10,0:14:56.58,Default,,0,0,0,,Kau benar-benar punya kekuatan.\NAku akan menamaimu... Wanda,
+Dialogue: 0,0:14:56.70,0:15:01.42,Default,,0,0,0,,tongkat Ajaib Yang Hebat!
+Dialogue: 0,0:15:02.30,0:15:04.46,Default,,0,0,0,,Cepat, Ayah akan membuat permintaan lain.
+Dialogue: 0,0:15:04.86,0:15:08.42,Default,,0,0,0,,Aku ingin hujan kue dadar!
+Dialogue: 0,0:15:26.10,0:15:29.90,Default,,0,0,0,,Aku ingin Natal setiap hari.
+Dialogue: 0,0:15:33.94,0:15:36.14,Default,,0,0,0,,Selamat Natal, Semua!
+Dialogue: 0,0:15:40.14,0:15:44.10,Default,,0,0,0,,Aku ingin lebih tinggi.
+Dialogue: 0,0:15:49.74,0:15:51.38,Default,,0,0,0,,Sekarang aku raksasa!
+Dialogue: 0,0:15:51.86,0:15:55.58,Default,,0,0,0,,Aku ingin... punya truk monster.
+Dialogue: 0,0:15:57.98,0:16:00.30,Default,,0,0,0,,Ya, kaos truk monster.
+Dialogue: 0,0:16:00.38,0:16:01.90,Default,,0,0,0,,{\an8}SI PENGGERAM
+Dialogue: 0,0:16:04.10,0:16:06.18,Default,,0,0,0,,TRUK MONSTER
+Dialogue: 0,0:16:06.26,0:16:07.70,Default,,0,0,0,,Aku ingin...
+Dialogue: 0,0:16:07.78,0:16:09.26,Default,,0,0,0,,Aku ingin tidak terlihat.
+Dialogue: 0,0:16:09.34,0:16:10.30,Default,,0,0,0,,Ayo, Darwin.
+Dialogue: 0,0:16:10.38,0:16:11.94,Default,,0,0,0,,Lakukan saja yang kulakukan.
+Dialogue: 0,0:16:12.70,0:16:14.38,Default,,0,0,0,,Di mana Ayah?
+Dialogue: 0,0:16:14.46,0:16:16.70,Default,,0,0,0,,Aku ingin tahu ke mana dia pergi.
+Dialogue: 0,0:16:17.18,0:16:20.74,Default,,0,0,0,,Lihat, dia meninggalkan tongkatnya\Nmengambang di udara.
+Dialogue: 0,0:16:22.18,0:16:23.46,Default,,0,0,0,,Dia di sini.
+Dialogue: 0,0:16:23.54,0:16:26.82,Default,,0,0,0,,Ayo, Darwin. Ayo pergi dan cari dia.
+Dialogue: 0,0:16:26.90,0:16:27.86,Default,,0,0,0,,Tapi dia di sini.
+Dialogue: 0,0:16:27.94,0:16:28.86,Default,,0,0,0,,Darwin!
+Dialogue: 0,0:16:30.30,0:16:31.34,Default,,0,0,0,,Aku ingin...
+Dialogue: 0,0:16:31.42,0:16:33.74,Default,,0,0,0,,Aku ingin tidak kepanasan.
+Dialogue: 0,0:16:41.78,0:16:42.74,Default,,0,0,0,,Tidak lagi.
+Dialogue: 0,0:16:43.30,0:16:44.70,Default,,0,0,0,,Tn. Watterson!
+Dialogue: 0,0:16:44.78,0:16:47.90,Default,,0,0,0,,Bisakah kau menahan diri\Nmengganggu bola mata istriku
+Dialogue: 0,0:16:47.98,0:16:50.06,Default,,0,0,0,,dengan tampilan publik yang vulgar?
+Dialogue: 0,0:16:51.10,0:16:53.30,Default,,0,0,0,,Maaf, Tn. Robinson.
+Dialogue: 0,0:16:53.38,0:16:54.50,Default,,0,0,0,,Hei.
+Dialogue: 0,0:16:54.58,0:16:55.98,Default,,0,0,0,,Tunggu sebentar.
+Dialogue: 0,0:16:56.50,0:16:59.70,Default,,0,0,0,,Kau memilih hari yang salah\Nuntuk berurusan dengan...
+Dialogue: 0,0:16:59.78,0:17:04.30,Default,,0,0,0,,- Kelinci Ahli Sihir!\N- Maaf, apa?
+Dialogue: 0,0:17:04.38,0:17:07.98,Default,,0,0,0,,Jika ingin pertarungan,\Nmaka akan kau dapati pertarungan!
+Dialogue: 0,0:17:08.06,0:17:10.46,Default,,0,0,0,,Tetapi aku harus memperingatkanmu,
+Dialogue: 0,0:17:10.54,0:17:14.18,Default,,0,0,0,,Aku memiliki kekuatan gaib!
+Dialogue: 0,0:17:14.26,0:17:17.66,Default,,0,0,0,,Satu-satunya hal yang gaib padamu\Nadalah ketidaktahuanmu.
+Dialogue: 0,0:17:19.46,0:17:23.46,Default,,0,0,0,,Aku tak akan tertawa\Njika sedang menghadapi
+Dialogue: 0,0:17:23.54,0:17:27.90,Default,,0,0,0,,Ahli Sihir Kelinci Perkasa!
+Dialogue: 0,0:17:27.98,0:17:30.90,Default,,0,0,0,,Satu-satunya yang perkasa denganmu\Nadalah ketidaktahuanmu.
+Dialogue: 0,0:17:32.14,0:17:33.62,Default,,0,0,0,,Kupakai lelucon sama lagi.
+Dialogue: 0,0:17:33.70,0:17:39.26,Default,,0,0,0,,Mungkin kau belum menyadari\Ntongkat ajaib dan jubahku!
+Dialogue: 0,0:17:39.34,0:17:40.34,Default,,0,0,0,,Kau tak punya jubah.
+Dialogue: 0,0:17:42.10,0:17:45.02,Default,,0,0,0,,Aku ingin sebuah jubah.
+Dialogue: 0,0:17:45.10,0:17:46.30,Default,,0,0,0,,Kau terlihat konyol.
+Dialogue: 0,0:17:46.38,0:17:48.50,Default,,0,0,0,,Aku tidak punya pilihan, Pak.
+Dialogue: 0,0:17:48.58,0:17:50.34,Default,,0,0,0,,Aku ingin...
+Dialogue: 0,0:17:50.42,0:17:51.74,Default,,0,0,0,,Kita mulai.
+Dialogue: 0,0:17:51.82,0:17:54.94,Default,,0,0,0,,Aku ingin kau terlihat konyol!
+Dialogue: 0,0:17:56.90,0:17:59.14,Default,,0,0,0,,Mengerikan! Lepaskan!
+Dialogue: 0,0:17:59.22,0:18:00.66,Default,,0,0,0,,Tutup matamu, Nona!
+Dialogue: 0,0:18:00.74,0:18:01.86,Default,,0,0,0,,Tidak! Pasang kembali!
+Dialogue: 0,0:18:01.94,0:18:03.30,Default,,0,0,0,,Pasang kembali!
+Dialogue: 0,0:18:04.34,0:18:05.94,Default,,0,0,0,,Semoga kepala istrimu jadi melon.
+Dialogue: 0,0:18:08.70,0:18:11.82,Default,,0,0,0,,Sekarang aku ingin kau terbang jauh\Ndari pandanganku.
+Dialogue: 0,0:18:14.42,0:18:20.22,Default,,0,0,0,,Kau berani meragukan\NAhli Sihir Kelinci Maha Kuasa!
+Dialogue: 0,0:18:20.30,0:18:22.10,Default,,0,0,0,,Aku tak bisa menahannya lagi!
+Dialogue: 0,0:18:22.18,0:18:23.74,Default,,0,0,0,,Sekarang, pergilah!
+Dialogue: 0,0:18:27.82,0:18:28.94,Default,,0,0,0,,Dia penyihir asli.
+Dialogue: 0,0:18:29.02,0:18:30.54,Default,,0,0,0,,Lari, Margaret!
+Dialogue: 0,0:18:33.78,0:18:35.54,Default,,0,0,0,,Tn. Ayah berubah jahat.
+Dialogue: 0,0:18:35.62,0:18:37.30,Default,,0,0,0,,Mungkin saatnya berkata sebenarnya.
+Dialogue: 0,0:18:37.38,0:18:39.74,Default,,0,0,0,,Tetapi jika mengatakan sebenarnya,\Ndia akan sedih,
+Dialogue: 0,0:18:39.82,0:18:40.90,Default,,0,0,0,,seperti semasa kecil.
+Dialogue: 0,0:18:40.98,0:18:42.58,Default,,0,0,0,,Kau benar.
+Dialogue: 0,0:18:43.10,0:18:43.98,Default,,0,0,0,,Aku tahu!
+Dialogue: 0,0:18:44.06,0:18:46.22,Default,,0,0,0,,Kita harus mengambil tongkatnya kembali!
+Dialogue: 0,0:18:49.90,0:18:52.42,Default,,0,0,0,,Apakah ada\Nyang tak bisa kau lakukan, Wanda?
+Dialogue: 0,0:18:52.50,0:18:56.74,Default,,0,0,0,,Aku akhirnya mengerti kekuatan sejatimu!
+Dialogue: 0,0:18:56.82,0:18:58.22,Default,,0,0,0,,Aku ingin...
+Dialogue: 0,0:18:58.30,0:19:00.10,Default,,0,0,0,,Aku ingin...
+Dialogue: 0,0:19:00.18,0:19:01.94,Default,,0,0,0,,Ini sudah berlangsung cukup lama.
+Dialogue: 0,0:19:03.66,0:19:05.42,Default,,0,0,0,,Apa yang kalian lakukan di sini?
+Dialogue: 0,0:19:05.50,0:19:08.02,Default,,0,0,0,,Tongkat ini, telah membuatmu jahat.
+Dialogue: 0,0:19:08.10,0:19:09.18,Default,,0,0,0,,Kami ambil kembali.
+Dialogue: 0,0:19:09.98,0:19:14.26,Default,,0,0,0,,Kalian kira manusia biasa\Npunya kekuatan untuk menantangku?
+Dialogue: 0,0:19:14.34,0:19:18.54,Default,,0,0,0,,Ayo, ambil tongkatnya jika berani.
+Dialogue: 0,0:19:22.14,0:19:23.62,Default,,0,0,0,,Mantra tergelincir!
+Dialogue: 0,0:19:23.70,0:19:25.02,Default,,0,0,0,,Kita harus melakukannya.
+Dialogue: 0,0:19:25.10,0:19:26.98,Default,,0,0,0,,Hatinya akan hancur jika dia tahu.
+Dialogue: 0,0:19:30.22,0:19:31.82,Default,,0,0,0,,Tak lihatkah kau menjadi apa?
+Dialogue: 0,0:19:31.90,0:19:33.94,Default,,0,0,0,,Aku bisa melihat dengan jelas.
+Dialogue: 0,0:19:34.02,0:19:38.38,Default,,0,0,0,,Aku telah menjadi ahli penyihir!
+Dialogue: 0,0:19:42.46,0:19:43.42,Default,,0,0,0,,Gerak lambat!
+Dialogue: 0,0:19:43.54,0:19:47.82,Default,,0,0,0,,Kekuatannya telah menguasaimu.
+Dialogue: 0,0:19:47.90,0:19:48.82,Default,,0,0,0,,Mantra terbalik!
+Dialogue: 0,0:19:48.90,0:19:50.86,Default,,0,0,0,,Menguasaimu telah kekuatannya!
+Dialogue: 0,0:19:50.94,0:19:54.42,Default,,0,0,0,,Tidak, ini lebih seperti...
+Dialogue: 0,0:19:55.58,0:19:56.70,Default,,0,0,0,,Mantra cinta!
+Dialogue: 0,0:20:11.34,0:20:12.98,Default,,0,0,0,,Mantra dalam-ke-luar!
+Dialogue: 0,0:20:15.42,0:20:16.58,Default,,0,0,0,,Menjijikkan!
+Dialogue: 0,0:20:16.66,0:20:17.78,Default,,0,0,0,,Mantra kembali-normal!
+Dialogue: 0,0:20:20.50,0:20:21.70,Default,,0,0,0,,Beri kami tongkatnya!
+Dialogue: 0,0:20:21.78,0:20:22.82,Default,,0,0,0,,Tidak akan pernah!
+Dialogue: 0,0:20:22.90,0:20:25.86,Default,,0,0,0,,Aku ingin wajahmu jadi bokongnya\Ndan bokongnya jadi wajahmu!
+Dialogue: 0,0:20:25.94,0:20:27.98,Default,,0,0,0,,- Benarkah?\N- Aku menginginkannya, 'kan?
+Dialogue: 0,0:20:33.70,0:20:37.50,Default,,0,0,0,,Kini aku ingin bokongmu jadi wajahnya\Ndan wajahnya jadi bokongmu!
+Dialogue: 0,0:20:40.82,0:20:44.42,Default,,0,0,0,,Aku ingin wajahmu mencium bokongnya
+Dialogue: 0,0:20:44.50,0:20:46.74,Default,,0,0,0,,dan bokongnya mencium wajahmu!
+Dialogue: 0,0:20:48.26,0:20:49.38,Default,,0,0,0,,Ini harus dihentikan.
+Dialogue: 0,0:20:52.02,0:20:53.30,Default,,0,0,0,,Ayah!
+Dialogue: 0,0:20:53.38,0:20:54.90,Default,,0,0,0,,{\an8}Ayah perlu tahu sesuatu.
+Dialogue: 0,0:20:54.98,0:20:57.18,Default,,0,0,0,,Ada apa? Kenapa kalian berhenti?
+Dialogue: 0,0:20:58.18,0:20:59.62,Default,,0,0,0,,Tongkat itu palsu.
+Dialogue: 0,0:20:59.70,0:21:02.50,Default,,0,0,0,,{\an8}Itu hanya mainan plastik,\Ndari paket serealia.
+Dialogue: 0,0:21:04.82,0:21:05.98,Default,,0,0,0,,Omong kosong!
+Dialogue: 0,0:21:06.06,0:21:10.94,Default,,0,0,0,,Jika itu benar, bagaimana menjelaskan ini?\NMantra terbang!
+Dialogue: 0,0:21:14.90,0:21:16.14,Default,,0,0,0,,Itu kami.
+Dialogue: 0,0:21:16.22,0:21:18.58,Default,,0,0,0,,Kami mewujudkannya sejak awal.
+Dialogue: 0,0:21:18.66,0:21:20.02,Default,,0,0,0,,Semoga kau tak marah.
+Dialogue: 0,0:21:20.10,0:21:24.50,Default,,0,0,0,,Maksudnya, kalian menghabiskan hari
+Dialogue: 0,0:21:24.58,0:21:26.62,Default,,0,0,0,,mewujudkan keinginan menjadi kenyataan?
+Dialogue: 0,0:21:26.70,0:21:28.14,Default,,0,0,0,,Kalian melakukannya untukku?
+Dialogue: 0,0:21:28.22,0:21:29.46,Default,,0,0,0,,Tentu saja!
+Dialogue: 0,0:21:29.54,0:21:33.26,Default,,0,0,0,,Bahkan saat aku membuat\Nbokongmu mencium wajahnya dan wajahnya
+Dialogue: 0,0:21:33.34,0:21:35.90,Default,,0,0,0,,mencium bokongmu,\Nkalian melakukan itu untukku?
+Dialogue: 0,0:21:37.10,0:21:38.74,Default,,0,0,0,,Kemarilah dan peluk aku.
+Dialogue: 0,0:21:43.26,0:21:44.46,Default,,0,0,0,,Tetapi tunggu dulu.
+Dialogue: 0,0:21:44.54,0:21:48.02,Default,,0,0,0,,Jika kalian membuat keinginanku\Nmenjadi kenyataan,
+Dialogue: 0,0:21:48.10,0:21:52.82,Default,,0,0,0,,bukankah itu berarti Wanda\NTongkat Ajaib Yang Hebat itu palsu?
+Dialogue: 0,0:21:54.10,0:21:55.02,Default,,0,0,0,,Ya.
+Dialogue: 0,0:21:55.50,0:21:57.10,Default,,0,0,0,,Penipu?
+Dialogue: 0,0:21:59.98,0:22:02.14,Default,,0,0,0,,Tidak!
+Dialogue: 0,0:22:08.74,0:22:10.30,Default,,0,0,0,,Ini milikku!
+Dialogue: 0,0:22:10.38,0:22:13.18,Default,,0,0,0,,Kekuatannya milikku!
+Dialogue: 0,0:22:14.34,0:22:16.26,Default,,0,0,0,,Aku ingin rambutmu tak konyol begitu.
+Dialogue: 0,0:22:19.06,0:22:20.42,Default,,0,0,0,,Andai aku tak mengatakannya.
+Dialogue: 0,0:22:53.74,0:22:55.74,Default,,0,0,0,,{\an8}Terjemahan subtitle oleh Jasmine A

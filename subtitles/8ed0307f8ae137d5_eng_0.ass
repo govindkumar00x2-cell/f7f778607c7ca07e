@@ -1,0 +1,466 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.02,0:00:02.82,Default,,0,0,0,,[theme music playing]
+Dialogue: 0,0:00:25.82,0:00:28.98,Default,,0,0,0,,{\an8}[Richard panting]\NCome on, you guys! We're gonna be late!
+Dialogue: 0,0:00:29.06,0:00:32.50,Default,,0,0,0,,Remind me again exactly why\Nwe're at school on a Saturday.
+Dialogue: 0,0:00:32.58,0:00:34.74,Default,,0,0,0,,Are you kidding me? It's Club Day.
+Dialogue: 0,0:00:34.82,0:00:36.58,Default,,0,0,0,,It's the only day of the week\Nwhen I get to hang out
+Dialogue: 0,0:00:36.66,0:00:37.98,Default,,0,0,0,,with people I really like.
+Dialogue: 0,0:00:38.06,0:00:38.94,Default,,0,0,0,,[all] What?
+Dialogue: 0,0:00:39.14,0:00:41.02,Default,,0,0,0,,Uh... Got to go!
+Dialogue: 0,0:00:41.10,0:00:43.70,Default,,0,0,0,,OK... See you all back here at 5:00.
+Dialogue: 0,0:00:44.42,0:00:47.14,Default,,0,0,0,,But wait! I{\i1} {\i0}don't have a club to go to!
+Dialogue: 0,0:00:48.30,0:00:50.22,Default,,0,0,0,,Well, Mom, looks like it's your lucky day.
+Dialogue: 0,0:00:50.30,0:00:52.42,Default,,0,0,0,,I'm coming with you\Nto your Anger Management Club.
+Dialogue: 0,0:00:52.50,0:00:53.78,Default,,0,0,0,,Oh, that's sweet, Gumball,
+Dialogue: 0,0:00:53.86,0:00:56.30,Default,,0,0,0,,but behind this door,\NI'm a very different person.
+Dialogue: 0,0:00:56.38,0:00:58.46,Default,,0,0,0,,Trust me, you don't want to see this.
+Dialogue: 0,0:00:58.82,0:01:00.26,Default,,0,0,0,,[Mr. Small] Hello, Nicole. Welcome to--
+Dialogue: 0,0:01:01.46,0:01:02.82,Default,,0,0,0,,[groans]
+Dialogue: 0,0:01:02.90,0:01:04.82,Default,,0,0,0,,Could you guys keep it down a little?
+Dialogue: 0,0:01:04.90,0:01:06.50,Default,,0,0,0,,[Nicole] You keep it down!!
+Dialogue: 0,0:01:06.58,0:01:08.70,Default,,0,0,0,,Hey, Anais. What club are you in?
+Dialogue: 0,0:01:08.78,0:01:11.82,Default,,0,0,0,,-Physics Club.\N-Well, today's your lucky day, because I--
+Dialogue: 0,0:01:11.90,0:01:13.10,Default,,0,0,0,,[Anais] Let me stop you right there.
+Dialogue: 0,0:01:13.18,0:01:15.58,Default,,0,0,0,,You know there are different types\Nof intelligence?
+Dialogue: 0,0:01:15.70,0:01:16.62,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:01:16.70,0:01:18.18,Default,,0,0,0,,I don't think you have any of them.
+Dialogue: 0,0:01:18.26,0:01:20.18,Default,,0,0,0,,-I don't get it.\N-Exactly.
+Dialogue: 0,0:01:20.30,0:01:22.66,Default,,0,0,0,,Oh, come on! Oh, let me in!
+Dialogue: 0,0:01:22.74,0:01:24.34,Default,,0,0,0,,Don't be a club hog!
+Dialogue: 0,0:01:24.86,0:01:26.14,Default,,0,0,0,,Fine.
+Dialogue: 0,0:01:26.98,0:01:29.06,Default,,0,0,0,,Dad, can I join your Fantasy Club?
+Dialogue: 0,0:01:29.14,0:01:31.10,Default,,0,0,0,,Who be there?
+Dialogue: 0,0:01:31.18,0:01:33.42,Default,,0,0,0,,-It's me, Gumball.\N-Be you orc?
+Dialogue: 0,0:01:33.50,0:01:35.22,Default,,0,0,0,,-No.\N-Be you dwarf?
+Dialogue: 0,0:01:35.30,0:01:36.90,Default,,0,0,0,,No, I'm your son.
+Dialogue: 0,0:01:36.98,0:01:39.86,Default,,0,0,0,,Be you bearer of savory snacks\Nfor the elders?
+Dialogue: 0,0:01:39.94,0:01:42.18,Default,,0,0,0,,-What? No.\N-Then begone!
+Dialogue: 0,0:01:42.38,0:01:43.22,Default,,0,0,0,,[groans]
+Dialogue: 0,0:01:43.34,0:01:44.18,Default,,0,0,0,,What's up?
+Dialogue: 0,0:01:44.26,0:01:46.46,Default,,0,0,0,,Man, there's got to be a club\Nfor me somewhere.
+Dialogue: 0,0:01:46.54,0:01:49.34,Default,,0,0,0,,-You could always join my club.\N-What is it?
+Dialogue: 0,0:01:49.42,0:01:51.62,Default,,0,0,0,,Synchronized swimming!
+Dialogue: 0,0:01:57.50,0:02:00.46,Default,,0,0,0,,Mmm. You're good, but I can do better.
+Dialogue: 0,0:02:00.62,0:02:04.42,Default,,0,0,0,,Here comes\Nthe Swan Dive of Eternal Beauty!
+Dialogue: 0,0:02:04.66,0:02:05.62,Default,,0,0,0,,[bird call]
+Dialogue: 0,0:02:15.14,0:02:17.14,Default,,0,0,0,,[coughing and wretching]
+Dialogue: 0,0:02:19.70,0:02:21.78,Default,,0,0,0,,So, how graceful was that?
+Dialogue: 0,0:02:21.86,0:02:23.42,Default,,0,0,0,,Dude, you can't swim.
+Dialogue: 0,0:02:23.50,0:02:25.66,Default,,0,0,0,,[cough] Fair point.
+Dialogue: 0,0:02:25.74,0:02:28.58,Default,,0,0,0,,Uh, has anyone seen my trunks?
+Dialogue: 0,0:02:29.90,0:02:31.18,Default,,0,0,0,,[Banana Joe] Yeah!
+Dialogue: 0,0:02:31.26,0:02:33.10,Default,,0,0,0,,-Touchdown!\N-All right!
+Dialogue: 0,0:02:33.26,0:02:34.38,Default,,0,0,0,,Slam-dunk!
+Dialogue: 0,0:02:34.46,0:02:36.46,Default,,0,0,0,,[both] Yeah!
+Dialogue: 0,0:02:36.58,0:02:38.58,Default,,0,0,0,,Hey, guys. Is this the Football Club?
+Dialogue: 0,0:02:38.66,0:02:39.66,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:02:39.74,0:02:43.22,Default,,0,0,0,,-Well, uh, did I miss the game?\N-No, it's going on right out there.
+Dialogue: 0,0:02:43.30,0:02:44.30,Default,,0,0,0,,Why aren't you playing?
+Dialogue: 0,0:02:44.38,0:02:46.22,Default,,0,0,0,,-'Cause we're the reserve team!\N-We're the reserve team!
+Dialogue: 0,0:02:46.30,0:02:47.98,Default,,0,0,0,,Cool. So, can I join?
+Dialogue: 0,0:02:48.06,0:02:50.50,Default,,0,0,0,,I don't know. Are you man enough?
+Dialogue: 0,0:02:50.58,0:02:53.50,Default,,0,0,0,,[scoffs] Me? I'm at least 50% man.
+Dialogue: 0,0:02:53.58,0:02:55.34,Default,,0,0,0,,Well, in that case, here's your towel.
+Dialogue: 0,0:02:55.42,0:02:56.38,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:02:56.46,0:02:58.86,Default,,0,0,0,,So... Do you guys ever get to play?
+Dialogue: 0,0:02:58.94,0:03:01.66,Default,,0,0,0,,Nah, we just hang out here\Nand act kinda sporty.
+Dialogue: 0,0:03:01.74,0:03:04.42,Default,,0,0,0,,You guys just take showers,\Nhang around in towels,
+Dialogue: 0,0:03:04.50,0:03:05.70,Default,,0,0,0,,and high-five each other?
+Dialogue: 0,0:03:05.78,0:03:07.94,Default,,0,0,0,,There's a little bit more to it than that.
+Dialogue: 0,0:03:12.70,0:03:14.02,Default,,0,0,0,,Ow! OK, OK--
+Dialogue: 0,0:03:14.10,0:03:15.42,Default,,0,0,0,,Ow! OK, OK!
+Dialogue: 0,0:03:17.22,0:03:18.78,Default,,0,0,0,,[all laughing]
+Dialogue: 0,0:03:21.06,0:03:23.14,Default,,0,0,0,,Hey, Hector, is the game over?
+Dialogue: 0,0:03:23.22,0:03:25.62,Default,,0,0,0,,[Hector] Yeah. We lost.
+Dialogue: 0,0:03:25.78,0:03:26.62,Default,,0,0,0,,Uh-oh!
+Dialogue: 0,0:03:26.74,0:03:27.70,Default,,0,0,0,,What?
+Dialogue: 0,0:03:29.26,0:03:31.38,Default,,0,0,0,,-[whiplash]\N-[all screaming]
+Dialogue: 0,0:03:32.02,0:03:34.46,Default,,0,0,0,,[wincing and groaning]
+Dialogue: 0,0:03:35.62,0:03:37.66,Default,,0,0,0,,[bolts locking]
+Dialogue: 0,0:03:38.66,0:03:41.14,Default,,0,0,0,,Oh, why doesn't anyone want me\Nin their club?
+Dialogue: 0,0:03:41.22,0:03:44.34,Default,,0,0,0,,It can't have anything to do with me,\Nmy talent, my intelligence,
+Dialogue: 0,0:03:44.42,0:03:46.18,Default,,0,0,0,,or my general awesomeness.
+Dialogue: 0,0:03:47.42,0:03:48.66,Default,,0,0,0,,You know what?
+Dialogue: 0,0:03:48.74,0:03:51.78,Default,,0,0,0,,Too bad for you jealous people,\N'cause I'm starting my own club,
+Dialogue: 0,0:03:51.86,0:03:53.74,Default,,0,0,0,,and you are not invited!
+Dialogue: 0,0:03:53.82,0:03:57.62,Default,,0,0,0,,OK, I'd like to welcome everyone\Nto "Gumball's Club of Gumball."
+Dialogue: 0,0:03:57.70,0:04:00.06,Default,,0,0,0,,First order of business, attendance.
+Dialogue: 0,0:04:00.94,0:04:02.38,Default,,0,0,0,,Mmm. Pretty good.
+Dialogue: 0,0:04:02.46,0:04:05.26,Default,,0,0,0,,Now, it seems like recently\Nwe've been let down by certain
+Dialogue: 0,0:04:05.34,0:04:09.50,Default,,0,0,0,,family members.\NSo I propose a little exercise in trust.
+Dialogue: 0,0:04:09.58,0:04:11.46,Default,,0,0,0,,OK, don't worry, Gumball.
+Dialogue: 0,0:04:11.54,0:04:15.30,Default,,0,0,0,,Just close your eyes, let yourself\Nfall back, and someone will catch you.
+Dialogue: 0,0:04:16.34,0:04:18.18,Default,,0,0,0,,Well, I'm a bit scared, Gumball.
+Dialogue: 0,0:04:18.78,0:04:21.54,Default,,0,0,0,,Well, that's why it's called\Na trust exercise.
+Dialogue: 0,0:04:21.66,0:04:22.74,Default,,0,0,0,,Come on, dude.
+Dialogue: 0,0:04:23.30,0:04:25.30,Default,,0,0,0,,Mmm... OK.
+Dialogue: 0,0:04:25.46,0:04:26.42,Default,,0,0,0,,[inhales]
+Dialogue: 0,0:04:27.66,0:04:29.10,Default,,0,0,0,,[groans]
+Dialogue: 0,0:04:29.70,0:04:30.62,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:04:30.78,0:04:33.50,Default,,0,0,0,,All in favor of disbanding\Nthe club, say, "Aye."
+Dialogue: 0,0:04:33.82,0:04:34.78,Default,,0,0,0,,Aye.
+Dialogue: 0,0:04:35.02,0:04:36.34,Default,,0,0,0,,Motion carried.
+Dialogue: 0,0:04:36.42,0:04:38.86,Default,,0,0,0,,Aw, man. I'm such a reject.
+Dialogue: 0,0:04:38.94,0:04:41.86,Default,,0,0,0,,I wish there was a club\Nfor people like me that no one liked.
+Dialogue: 0,0:04:41.94,0:04:43.74,Default,,0,0,0,,I'd join that club in a second.
+Dialogue: 0,0:04:43.82,0:04:45.90,Default,,0,0,0,,I wouldn't even care what it was about.
+Dialogue: 0,0:04:46.30,0:04:47.62,Default,,0,0,0,,[disembodied voices whispering]
+Dialogue: 0,0:04:52.14,0:04:52.94,Default,,0,0,0,,[Gumball] Uh?
+Dialogue: 0,0:04:53.86,0:04:55.62,Default,,0,0,0,,Uh, what's going on?
+Dialogue: 0,0:04:55.74,0:04:58.58,Default,,0,0,0,,Look no further, fellow loser.
+Dialogue: 0,0:04:58.66,0:04:59.66,Default,,0,0,0,,What the...
+Dialogue: 0,0:04:59.74,0:05:02.82,Default,,0,0,0,,We are the unsought, the weird.
+Dialogue: 0,0:05:02.90,0:05:05.50,Default,,0,0,0,,Let me introduce you to...
+Dialogue: 0,0:05:05.98,0:05:08.38,Default,,0,0,0,,the Reject Club!
+Dialogue: 0,0:05:08.50,0:05:10.02,Default,,0,0,0,,{\an8}Always accepting new members.
+Dialogue: 0,0:05:10.98,0:05:14.70,Default,,0,0,0,,{\an8}Pbfft. Thanks. I'm desperate,\Nbut not that desperate.
+Dialogue: 0,0:05:14.78,0:05:16.98,Default,,0,0,0,,{\an8}No, wait! We really need new members.
+Dialogue: 0,0:05:17.06,0:05:18.66,Default,,0,0,0,,{\an8}We're so bored of talking to each other,
+Dialogue: 0,0:05:18.74,0:05:20.94,Default,,0,0,0,,{\an8}we've been phoning up the speaking clock\Nfor conversation.
+Dialogue: 0,0:05:21.02,0:05:23.58,Default,,0,0,0,,{\an8}If you want, you could be our president\Nor something.
+Dialogue: 0,0:05:23.66,0:05:26.30,Default,,0,0,0,,{\an8}Or, or, or even better, our king!
+Dialogue: 0,0:05:26.38,0:05:30.22,Default,,0,0,0,,{\an8}Picture this, Gumball Watterson,\Nking of the Rejects!
+Dialogue: 0,0:05:32.10,0:05:35.50,Default,,0,0,0,,{\an8}Pbfft. What? King of the Rejects?\NSeriously?
+Dialogue: 0,0:05:35.58,0:05:36.46,Default,,0,0,0,,[amused chuckle]
+Dialogue: 0,0:05:36.70,0:05:38.90,Default,,0,0,0,,Thanks for the offer, guys,\Nbut it's a "no."
+Dialogue: 0,0:05:39.66,0:05:40.94,Default,,0,0,0,,King of the Rejects.
+Dialogue: 0,0:05:41.98,0:05:43.46,Default,,0,0,0,,He rejected us.
+Dialogue: 0,0:05:43.54,0:05:45.54,Default,,0,0,0,,And laughed at our loneliness.
+Dialogue: 0,0:05:45.66,0:05:49.86,Default,,0,0,0,,Well, we'll see if he's still too good\Nfor us when we've finished with him.
+Dialogue: 0,0:05:49.94,0:05:51.74,Default,,0,0,0,,To the nerd-mobile!
+Dialogue: 0,0:05:51.82,0:05:53.14,Default,,0,0,0,,[humming Batman theme]
+Dialogue: 0,0:05:55.78,0:05:58.82,Default,,0,0,0,,Rejected, even by my own family!
+Dialogue: 0,0:05:58.90,0:06:00.86,Default,,0,0,0,,Look, honey, you're not a baby anymore.
+Dialogue: 0,0:06:00.94,0:06:02.98,Default,,0,0,0,,You need to be able to do things\Non your own.
+Dialogue: 0,0:06:03.06,0:06:05.22,Default,,0,0,0,,Oh, there must have been one club\Nthat wanted you.
+Dialogue: 0,0:06:05.30,0:06:06.66,Default,,0,0,0,,Yeah, the Rejects Club.
+Dialogue: 0,0:06:06.74,0:06:08.38,Default,,0,0,0,,But I politely declined.
+Dialogue: 0,0:06:09.26,0:06:10.74,Default,,0,0,0,,[screams]
+Dialogue: 0,0:06:10.90,0:06:12.42,Default,,0,0,0,,Oh, it's OK.
+Dialogue: 0,0:06:12.50,0:06:14.06,Default,,0,0,0,,It landed in the vegetables.
+Dialogue: 0,0:06:14.54,0:06:16.26,Default,,0,0,0,,[screams] The cake!
+Dialogue: 0,0:06:16.34,0:06:18.74,Default,,0,0,0,,Look, there's a DVD tied to it.
+Dialogue: 0,0:06:18.82,0:06:19.70,Default,,0,0,0,,[beep]
+Dialogue: 0,0:06:19.78,0:06:22.74,Default,,0,0,0,,{\i1}Greetings, Gumball Watterson,{\i0}\N{\i1}from our secret lair.{\i0}
+Dialogue: 0,0:06:22.82,0:06:24.30,Default,,0,0,0,,Isn't that just the library?
+Dialogue: 0,0:06:24.38,0:06:27.30,Default,,0,0,0,,-There's more!\N{\i1}-So, you think you're too good for us, eh?{\i0}
+Dialogue: 0,0:06:27.38,0:06:30.62,Default,,0,0,0,,{\i1}Well, you'll soon change your mind{\i0}\N{\i1}when we upload your embarrassing{\i0}
+Dialogue: 0,0:06:30.70,0:06:34.22,Default,,0,0,0,,{\i1}school record in a web video{\i0}\N{\i1}hosted by none other than you.{\i0}
+Dialogue: 0,0:06:34.78,0:06:37.90,Default,,0,0,0,,{\i1}My name is Gumball Watterson,{\i0}\N{\i1}and my IQ is smaller than my shoe size.{\i0}
+Dialogue: 0,0:06:37.98,0:06:39.54,Default,,0,0,0,,{\i1}I wore diapers up till the age of 11,{\i0}
+Dialogue: 0,0:06:39.62,0:06:41.98,Default,,0,0,0,,{\i1}and I once got detention{\i0}\N{\i1}for calling Miss Simian, "Mum."{\i0}
+Dialogue: 0,0:06:42.10,0:06:43.98,Default,,0,0,0,,[gasp] He looks just like you!
+Dialogue: 0,0:06:44.06,0:06:46.22,Default,,0,0,0,,{\i1}Our revenge plan is almost complete.{\i0}
+Dialogue: 0,0:06:46.30,0:06:48.86,Default,,0,0,0,,[computer] Uploading.\N10 minutes till completion.
+Dialogue: 0,0:06:48.94,0:06:49.90,Default,,0,0,0,,[laughter]
+Dialogue: 0,0:06:50.14,0:06:52.38,Default,,0,0,0,,{\i1}And... cut. How was I? Evil enough?{\i0}
+Dialogue: 0,0:06:52.46,0:06:54.50,Default,,0,0,0,,Oh, great. Now the nerds are bullying me.
+Dialogue: 0,0:06:54.58,0:06:56.46,Default,,0,0,0,,I guess you want me to deal\Nwith this on my own.
+Dialogue: 0,0:06:56.54,0:06:57.42,Default,,0,0,0,,No.
+Dialogue: 0,0:06:57.50,0:07:00.62,Default,,0,0,0,,When someone picks a fight with one of us,\Nthey pick a fight with all of us.
+Dialogue: 0,0:07:00.70,0:07:03.50,Default,,0,0,0,,Everybody, get in the car.\NWe've still got time to stop them.
+Dialogue: 0,0:07:03.58,0:07:06.42,Default,,0,0,0,,But where is their secret hideout?
+Dialogue: 0,0:07:06.50,0:07:09.10,Default,,0,0,0,,It's in the library!
+Dialogue: 0,0:07:09.18,0:07:11.02,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:07:13.38,0:07:15.54,Default,,0,0,0,,No! It's locked!
+Dialogue: 0,0:07:15.62,0:07:17.18,Default,,0,0,0,,My reputation is ruined!
+Dialogue: 0,0:07:17.26,0:07:18.46,Default,,0,0,0,,No, not yet.
+Dialogue: 0,0:07:18.54,0:07:20.06,Default,,0,0,0,,Quick, someone make me angry.
+Dialogue: 0,0:07:21.02,0:07:23.86,Default,,0,0,0,,I taped a wrestling match\Nover our wedding video.
+Dialogue: 0,0:07:24.70,0:07:26.78,Default,,0,0,0,,[scream increasing in pitch]
+Dialogue: 0,0:07:27.98,0:07:29.26,Default,,0,0,0,,Go on without me!
+Dialogue: 0,0:07:30.22,0:07:33.38,Default,,0,0,0,,I'm out of control!
+Dialogue: 0,0:07:35.38,0:07:37.54,Default,,0,0,0,,Thou shalt not pass!
+Dialogue: 0,0:07:37.62,0:07:41.58,Default,,0,0,0,,You've crossed the wrong wizard,\Nyoung man! I am level 40!
+Dialogue: 0,0:07:41.66,0:07:44.14,Default,,0,0,0,,Let the battle commence!
+Dialogue: 0,0:07:45.62,0:07:47.50,Default,,0,0,0,,Hurrah! I get the first shot.
+Dialogue: 0,0:07:47.58,0:07:49.82,Default,,0,0,0,,Meteor sword!
+Dialogue: 0,0:07:51.54,0:07:53.82,Default,,0,0,0,,He's good, but I can't afford to lose.
+Dialogue: 0,0:07:53.90,0:07:55.26,Default,,0,0,0,,Magic missile!
+Dialogue: 0,0:07:55.50,0:07:59.30,Default,,0,0,0,,Boing! Deflected by the Shield of Zanthor!
+Dialogue: 0,0:08:00.90,0:08:02.86,Default,,0,0,0,,{\an8}[gasp] Free spell!
+Dialogue: 0,0:08:02.94,0:08:05.90,Default,,0,0,0,,{\an8}You'll have to go without me.\NI'm stuck for the next two turns.
+Dialogue: 0,0:08:07.46,0:08:09.38,Default,,0,0,0,,Come on! The computer's just up ahead!
+Dialogue: 0,0:08:11.26,0:08:12.38,Default,,0,0,0,,Watch out!
+Dialogue: 0,0:08:14.46,0:08:15.46,Default,,0,0,0,,[all gasp]
+Dialogue: 0,0:08:17.90,0:08:21.42,Default,,0,0,0,,[relaxed chuckle]\NRelax. It's only Bobert. I can take him.
+Dialogue: 0,0:08:21.50,0:08:23.38,Default,,0,0,0,,{\i1}Initiating combat mode.{\i0}
+Dialogue: 0,0:08:23.46,0:08:24.90,Default,,0,0,0,,[rapid beeping]
+Dialogue: 0,0:08:30.90,0:08:31.90,Default,,0,0,0,,[roars]
+Dialogue: 0,0:08:33.62,0:08:35.58,Default,,0,0,0,,Don't worry, guys. I got this.
+Dialogue: 0,0:08:36.90,0:08:39.18,Default,,0,0,0,,[scream increasing in pitch]
+Dialogue: 0,0:08:39.74,0:08:40.78,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:08:40.86,0:08:42.54,Default,,0,0,0,,Leave it to me. Just go around him.
+Dialogue: 0,0:08:42.62,0:08:44.14,Default,,0,0,0,,Are you sure you're gonna be OK?
+Dialogue: 0,0:08:44.22,0:08:48.06,Default,,0,0,0,,Don't worry. The power of physics\Nhas never failed me yet!
+Dialogue: 0,0:09:00.50,0:09:03.10,Default,,0,0,0,,The computer!\NThis is our chance to stop the upload.
+Dialogue: 0,0:09:03.18,0:09:04.94,Default,,0,0,0,,{\i1}Thirty seconds to completion.{\i0}
+Dialogue: 0,0:09:05.02,0:09:05.94,Default,,0,0,0,,[Gumball gasps] There's a guard!
+Dialogue: 0,0:09:09.06,0:09:09.90,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:09:11.58,0:09:13.26,Default,,0,0,0,,{\an8}That guy looks pretty dangerous.
+Dialogue: 0,0:09:13.34,0:09:14.58,Default,,0,0,0,,{\an8}What are we gonna do?
+Dialogue: 0,0:09:14.66,0:09:16.18,Default,,0,0,0,,{\an8}Leave it to me.
+Dialogue: 0,0:09:17.06,0:09:18.74,Default,,0,0,0,,-[Darwin] Come on, punk.\N-Huh?
+Dialogue: 0,0:09:18.82,0:09:20.78,Default,,0,0,0,,Let's dance.
+Dialogue: 0,0:09:21.50,0:09:22.58,Default,,0,0,0,,[ballet music playing]
+Dialogue: 0,0:09:27.62,0:09:28.66,Default,,0,0,0,,Such grace!
+Dialogue: 0,0:09:30.10,0:09:31.34,Default,,0,0,0,,The rhythm...
+Dialogue: 0,0:09:31.42,0:09:33.06,Default,,0,0,0,,Must... synchronize!
+Dialogue: 0,0:09:34.94,0:09:35.82,Default,,0,0,0,,Thanks, buddy.
+Dialogue: 0,0:09:36.66,0:09:38.46,Default,,0,0,0,,{\an8}[automated female voice]\N{\i1}Five seconds to completion.{\i0}
+Dialogue: 0,0:09:38.54,0:09:40.82,Default,,0,0,0,,Yes! My reputation is safe.
+Dialogue: 0,0:09:40.90,0:09:42.14,Default,,0,0,0,,{\an8}{\i1}Four seconds till completion.{\i0}
+Dialogue: 0,0:09:42.46,0:09:43.58,Default,,0,0,0,,[powering down]
+Dialogue: 0,0:09:43.66,0:09:44.50,Default,,0,0,0,,{\an8}{\i1}Three seconds.{\i0}
+Dialogue: 0,0:09:45.54,0:09:46.86,Default,,0,0,0,,{\an8}{\i1}Two seconds.{\i0}
+Dialogue: 0,0:09:46.98,0:09:48.90,Default,,0,0,0,,{\an8}{\i1}One second till completion.{\i0}
+Dialogue: 0,0:09:48.98,0:09:50.26,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:09:51.66,0:09:53.26,Default,,0,0,0,,{\an8}{\i1}Upload complete.{\i0}
+Dialogue: 0,0:09:53.62,0:09:55.10,Default,,0,0,0,,No!
+Dialogue: 0,0:09:55.18,0:09:57.66,Default,,0,0,0,,{\i1}Sending to all school contacts.{\i0}
+Dialogue: 0,0:09:57.74,0:10:00.02,Default,,0,0,0,,{\i1}My name is Gumball Trisha Watterson.{\i0}
+Dialogue: 0,0:10:00.10,0:10:03.22,Default,,0,0,0,,{\i1}That's right,{\i0}\N{\i1}Trisha is my middle name, and I was born{\i0}
+Dialogue: 0,0:10:03.30,0:10:05.86,Default,,0,0,0,,{\i1}without eyebrows{\i0}\N{\i1}and need to draw them on every day.{\i0}
+Dialogue: 0,0:10:05.94,0:10:07.74,Default,,0,0,0,,{\i1}On hot days, I smell like pate,{\i0}
+Dialogue: 0,0:10:07.82,0:10:09.62,Default,,0,0,0,,{\i1}and teachers are advised{\i0}\N{\i1}not to mention it.{\i0}
+Dialogue: 0,0:10:09.70,0:10:11.90,Default,,0,0,0,,{\i1}Also, I have a glandular problem{\i0}\N{\i1}that causes inflammation--{\i0}
+Dialogue: 0,0:10:11.98,0:10:14.54,Default,,0,0,0,,OK! OK. You win.
+Dialogue: 0,0:10:14.62,0:10:15.86,Default,,0,0,0,,I'll join your club.
+Dialogue: 0,0:10:15.94,0:10:18.18,Default,,0,0,0,,Are you kidding?\NHave you seen your school record?
+Dialogue: 0,0:10:18.26,0:10:20.10,Default,,0,0,0,,We're desperate,\Nbut we're not that desperate.
+Dialogue: 0,0:10:20.18,0:10:21.30,Default,,0,0,0,,[club members laughing]
+Dialogue: 0,0:10:21.38,0:10:22.50,Default,,0,0,0,,Great.
+Dialogue: 0,0:10:22.58,0:10:25.10,Default,,0,0,0,,Rejected by the Reject Club.
+Dialogue: 0,0:10:26.34,0:10:29.06,Default,,0,0,0,,Well, that's my reputation ruined\Nuntil college.
+Dialogue: 0,0:10:29.14,0:10:30.02,Default,,0,0,0,,No, it isn't.
+Dialogue: 0,0:10:30.10,0:10:33.06,Default,,0,0,0,,I counter-hacked the main school server\Nand rerouted the e-mail
+Dialogue: 0,0:10:33.14,0:10:34.30,Default,,0,0,0,,before it got to anyone.
+Dialogue: 0,0:10:34.82,0:10:36.94,Default,,0,0,0,,[sighs] Oh, thank you, sis.
+Dialogue: 0,0:10:37.02,0:10:39.06,Default,,0,0,0,,Don't worry.\NWe'll always be there for you.
+Dialogue: 0,0:10:39.14,0:10:42.74,Default,,0,0,0,,You're part of the Watterson Club...\NTrisha.
+Dialogue: 0,0:10:42.82,0:10:45.02,Default,,0,0,0,,Yeah, and whose great idea was that?
+Dialogue: 0,0:10:45.10,0:10:47.06,Default,,0,0,0,,What's wrong with it?\NIt's short for "Tristopher."
+Dialogue: 0,0:10:47.14,0:10:49.38,Default,,0,0,0,,Richard, I thought\Nwe agreed on "Christopher."
+Dialogue: 0,0:10:49.46,0:10:52.14,Default,,0,0,0,,Christopher, Tristopher,\Nsame thing, right?
+Dialogue: 0,0:10:52.58,0:10:54.62,Default,,0,0,0,,So, what shall we do with these guys?
+Dialogue: 0,0:10:54.70,0:10:56.86,Default,,0,0,0,,Well, I think the responsible thing\Nto do would be
+Dialogue: 0,0:10:56.98,0:10:59.22,Default,,0,0,0,,to drive them home\Nand tell their parents what they've done.
+Dialogue: 0,0:11:01.06,0:11:01.98,Default,,0,0,0,,No?
+Dialogue: 0,0:11:02.06,0:11:04.06,Default,,0,0,0,,{\an8}Then how about we spray you in honey\Nand drop you off in
+Dialogue: 0,0:11:04.14,0:11:05.26,Default,,0,0,0,,{\an8}the bear cage at the zoo?
+Dialogue: 0,0:11:06.70,0:11:09.66,Default,,0,0,0,,OK, maybe you'd prefer to be dropped off\Nnaked at the mall?
+Dialogue: 0,0:11:13.74,0:11:15.62,Default,,0,0,0,,All those in favor, say, "Aye."
+Dialogue: 0,0:11:15.74,0:11:16.58,Default,,0,0,0,,-Aye!\N-Aye!
+Dialogue: 0,0:11:16.70,0:11:18.38,Default,,0,0,0,,[Gumball] Motion carried.
+Dialogue: 0,0:11:27.94,0:11:29.26,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:11:29.78,0:11:32.58,Default,,0,0,0,,I think lunch is the best,\Nbecause you've already had breakfast.
+Dialogue: 0,0:11:32.66,0:11:34.74,Default,,0,0,0,,But you still have dinner\Nto look forward to.
+Dialogue: 0,0:11:35.74,0:11:39.22,Default,,0,0,0,,[gasps] A plastic magic wand!
+Dialogue: 0,0:11:39.30,0:11:41.18,Default,,0,0,0,,[both] Sweet!
+Dialogue: 0,0:11:41.30,0:11:42.26,Default,,0,0,0,,Make a wish!
+Dialogue: 0,0:11:42.34,0:11:44.46,Default,,0,0,0,,I wish I had six eyes.
+Dialogue: 0,0:11:47.94,0:11:50.34,Default,,0,0,0,,One, two...
+Dialogue: 0,0:11:51.22,0:11:52.86,Default,,0,0,0,,Maybe you have to wave it.
+Dialogue: 0,0:11:52.94,0:11:55.14,Default,,0,0,0,,I wish Gumball had six eyes.
+Dialogue: 0,0:11:55.94,0:11:57.66,Default,,0,0,0,,One...
+Dialogue: 0,0:11:57.74,0:11:59.34,Default,,0,0,0,,two...
+Dialogue: 0,0:12:02.94,0:12:06.34,Default,,0,0,0,,-This magic wand is weak.\N-[gasp] Magic wand?
+Dialogue: 0,0:12:08.50,0:12:10.94,Default,,0,0,0,,-Can I have a turn?\N-Sure, but it doesn't really--
+Dialogue: 0,0:12:11.02,0:12:11.86,Default,,0,0,0,,Cool!
+Dialogue: 0,0:12:11.94,0:12:15.82,Default,,0,0,0,,With this, I can make\Nall my wishes come true.
+Dialogue: 0,0:12:16.06,0:12:19.06,Default,,0,0,0,,My first wish is that this wand\Ndoesn't turn out
+Dialogue: 0,0:12:19.18,0:12:21.82,Default,,0,0,0,,to be a big fraud,\Nlike that stupid wishbone!
+Dialogue: 0,0:12:21.90,0:12:22.94,Default,,0,0,0,,What wishbone?
+Dialogue: 0,0:12:23.02,0:12:26.50,Default,,0,0,0,,Well, when I was a boy about your age...
+Dialogue: 0,0:12:30.10,0:12:33.90,Default,,0,0,0,,I wish that the sausages\Nwould fly into my mouth!
+Dialogue: 0,0:12:39.82,0:12:43.62,Default,,0,0,0,,Mom, I made a wish on the wishbone,\Nand nothing happened!
+Dialogue: 0,0:12:43.70,0:12:46.22,Default,,0,0,0,,What did you think,\Nthat it was gonna come true?
+Dialogue: 0,0:12:46.30,0:12:47.78,Default,,0,0,0,,Magic isn't real.
+Dialogue: 0,0:12:48.34,0:12:52.70,Default,,0,0,0,,[gasp] You mean, it's... a fraud?
+Dialogue: 0,0:12:52.78,0:12:54.82,Default,,0,0,0,,Yeah. It's a fraud.
+Dialogue: 0,0:12:56.66,0:12:58.46,Default,,0,0,0,,No!
+Dialogue: 0,0:13:03.34,0:13:05.02,Default,,0,0,0,,[continues screaming]
+Dialogue: 0,0:13:06.62,0:13:10.34,Default,,0,0,0,,[Richard]\N{\i1}And I didn't stop screaming for 15 years.{\i0}
+Dialogue: 0,0:13:11.46,0:13:12.90,Default,,0,0,0,,[inaudible]
+Dialogue: 0,0:13:16.06,0:13:16.90,Default,,0,0,0,,[shushing]
+Dialogue: 0,0:13:20.74,0:13:23.86,Default,,0,0,0,,I never believed in anything again.
+Dialogue: 0,0:13:23.98,0:13:25.62,Default,,0,0,0,,But I believe this will be different.
+Dialogue: 0,0:13:25.70,0:13:29.10,Default,,0,0,0,,Now, I've got some wishing to do!
+Dialogue: 0,0:13:29.18,0:13:30.30,Default,,0,0,0,,[giggling]
+Dialogue: 0,0:13:30.54,0:13:32.18,Default,,0,0,0,,You know what this means, Darwin.
+Dialogue: 0,0:13:32.26,0:13:35.02,Default,,0,0,0,,We have to make sure\Nall of Dad's wishes come true.
+Dialogue: 0,0:13:35.10,0:13:36.02,Default,,0,0,0,,Why?
+Dialogue: 0,0:13:36.10,0:13:40.18,Default,,0,0,0,,Because if we don't, he'll never be able\Nto believe in anything again.
+Dialogue: 0,0:13:40.58,0:13:42.50,Default,,0,0,0,,And he might go crazy and start screaming.
+Dialogue: 0,0:13:42.58,0:13:45.30,Default,,0,0,0,,We have to make sure\Nhe thinks that wand is real.
+Dialogue: 0,0:13:45.38,0:13:46.58,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:13:50.66,0:13:54.06,Default,,0,0,0,,I wish for sausages to fly into my mouth.
+Dialogue: 0,0:13:57.62,0:13:59.82,Default,,0,0,0,,[ghostly sounds]
+Dialogue: 0,0:14:02.14,0:14:02.94,Default,,0,0,0,,[exclaims]
+Dialogue: 0,0:14:06.26,0:14:09.34,Default,,0,0,0,,I think you and me are gonna be friends.
+Dialogue: 0,0:14:09.42,0:14:11.98,Default,,0,0,0,,-[water gurgling]\N-Uh?
+Dialogue: 0,0:14:12.06,0:14:13.26,Default,,0,0,0,,Oh!
+Dialogue: 0,0:14:14.74,0:14:17.06,Default,,0,0,0,,I wish the sink was fixed.
+Dialogue: 0,0:14:17.14,0:14:20.06,Default,,0,0,0,,-Well, how do you fix the sink?\N-I don't know.
+Dialogue: 0,0:14:23.62,0:14:26.58,Default,,0,0,0,,Quick! Mr. Dad's gonna find out\Nthe wand's not real!
+Dialogue: 0,0:14:51.10,0:14:56.58,Default,,0,0,0,,You are truly powerful.\NI shall name you... Wanda,
+Dialogue: 0,0:14:56.70,0:15:01.42,Default,,0,0,0,,the Wonderful Wand of Wonder!
+Dialogue: 0,0:15:02.30,0:15:04.46,Default,,0,0,0,,Quick, I think\NDad's gonna make another wish.
+Dialogue: 0,0:15:04.86,0:15:08.42,Default,,0,0,0,,I wish it was raining pancakes!
+Dialogue: 0,0:15:16.62,0:15:17.78,Default,,0,0,0,,[laughing excitedly]
+Dialogue: 0,0:15:26.10,0:15:29.90,Default,,0,0,0,,I wish, I wish it was Christmas every day.
+Dialogue: 0,0:15:30.50,0:15:31.86,Default,,0,0,0,,-Ow!\N-["Wish you a Merry Christmas" playing]
+Dialogue: 0,0:15:32.66,0:15:33.70,Default,,0,0,0,,Ho, ho, ho!
+Dialogue: 0,0:15:33.94,0:15:36.14,Default,,0,0,0,,Merry Christmas, everyone!
+Dialogue: 0,0:15:38.10,0:15:39.10,Default,,0,0,0,,Oh!
+Dialogue: 0,0:15:40.14,0:15:44.10,Default,,0,0,0,,I wish... [groans] I wish I was taller.
+Dialogue: 0,0:15:49.74,0:15:51.86,Default,,0,0,0,,Now I'm a giant!
+Dialogue: 0,0:15:51.94,0:15:55.70,Default,,0,0,0,,I wish... I wish I had a monster truck.
+Dialogue: 0,0:15:55.94,0:15:57.66,Default,,0,0,0,,[engine rumbling]
+Dialogue: 0,0:15:57.98,0:16:00.30,Default,,0,0,0,,Yeah, a monster-truck T-shirt.
+Dialogue: 0,0:16:02.70,0:16:04.02,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:16:06.26,0:16:07.70,Default,,0,0,0,,I wish...
+Dialogue: 0,0:16:07.78,0:16:09.26,Default,,0,0,0,,I wish I could be invisible.
+Dialogue: 0,0:16:09.34,0:16:11.94,Default,,0,0,0,,Come on, Darwin. Just do what I do.
+Dialogue: 0,0:16:12.46,0:16:14.38,Default,,0,0,0,,Where's Dad?
+Dialogue: 0,0:16:14.46,0:16:16.70,Default,,0,0,0,,I wonder where he's gone.
+Dialogue: 0,0:16:17.18,0:16:20.74,Default,,0,0,0,,Look, he left his wand floating in midair.
+Dialogue: 0,0:16:22.18,0:16:23.46,Default,,0,0,0,,He's here.
+Dialogue: 0,0:16:23.54,0:16:26.82,Default,,0,0,0,,Come on, Darwin. Let's go and find him.
+Dialogue: 0,0:16:26.90,0:16:28.86,Default,,0,0,0,,-But he's here.\N-Darwin!
+Dialogue: 0,0:16:30.30,0:16:31.34,Default,,0,0,0,,[Richard] I wish...
+Dialogue: 0,0:16:31.42,0:16:33.94,Default,,0,0,0,,I wish I wasn't so hot.
+Dialogue: 0,0:16:34.50,0:16:36.82,Default,,0,0,0,,[exclaiming]
+Dialogue: 0,0:16:38.34,0:16:39.50,Default,,0,0,0,,[sighs contently]
+Dialogue: 0,0:16:41.78,0:16:42.74,Default,,0,0,0,,Not again.
+Dialogue: 0,0:16:43.30,0:16:44.66,Default,,0,0,0,,Mr. Watterson!
+Dialogue: 0,0:16:44.78,0:16:47.90,Default,,0,0,0,,Would you kindly refrain\Nfrom offending my wife's eyeballs
+Dialogue: 0,0:16:47.98,0:16:50.06,Default,,0,0,0,,with your public display of vulgarity?
+Dialogue: 0,0:16:50.14,0:16:51.22,Default,,0,0,0,,[Richard] Oh.
+Dialogue: 0,0:16:51.30,0:16:53.30,Default,,0,0,0,,Sorry, Mr. Robinson.
+Dialogue: 0,0:16:53.38,0:16:54.50,Default,,0,0,0,,Hey.
+Dialogue: 0,0:16:54.62,0:16:56.38,Default,,0,0,0,,Wait a second.
+Dialogue: 0,0:16:56.50,0:16:59.70,Default,,0,0,0,,You picked the wrong day to mess with...
+Dialogue: 0,0:16:59.78,0:17:04.30,Default,,0,0,0,,-the Bunny Warlock!\N-Sorry, what?
+Dialogue: 0,0:17:04.38,0:17:07.98,Default,,0,0,0,,If it's a fight you want,\Nit's a fight you've got!
+Dialogue: 0,0:17:08.06,0:17:10.42,Default,,0,0,0,,But I think I should warn you,
+Dialogue: 0,0:17:10.54,0:17:14.18,Default,,0,0,0,,I have supernatural powers!
+Dialogue: 0,0:17:14.26,0:17:17.66,Default,,0,0,0,,The only thing supernatural\Nabout you is your ignorance.
+Dialogue: 0,0:17:17.74,0:17:18.78,Default,,0,0,0,,[both laughing]
+Dialogue: 0,0:17:19.46,0:17:23.46,Default,,0,0,0,,I wouldn't be laughing if I was facing
+Dialogue: 0,0:17:23.54,0:17:27.90,Default,,0,0,0,,the Mighty Bunny Warlock!
+Dialogue: 0,0:17:27.98,0:17:30.90,Default,,0,0,0,,The only thing mighty about\Nyou is your ignorance.
+Dialogue: 0,0:17:32.14,0:17:33.62,Default,,0,0,0,,I used the same joke again.
+Dialogue: 0,0:17:33.70,0:17:39.26,Default,,0,0,0,,Perhaps you haven't noticed\Nmy magic wand and my cape!
+Dialogue: 0,0:17:39.34,0:17:40.34,Default,,0,0,0,,You don't have a cape.
+Dialogue: 0,0:17:40.42,0:17:41.42,Default,,0,0,0,,Mm?
+Dialogue: 0,0:17:42.10,0:17:43.82,Default,,0,0,0,,I wish for a cape.
+Dialogue: 0,0:17:45.10,0:17:46.30,Default,,0,0,0,,You look ridiculous.
+Dialogue: 0,0:17:46.38,0:17:48.50,Default,,0,0,0,,You leave me no choice, sir.
+Dialogue: 0,0:17:48.58,0:17:50.46,Default,,0,0,0,,I wish... I wish...
+Dialogue: 0,0:17:50.54,0:17:51.74,Default,,0,0,0,,Here we go.
+Dialogue: 0,0:17:51.82,0:17:54.94,Default,,0,0,0,,I wish you looked ridiculous!
+Dialogue: 0,0:17:55.90,0:17:56.74,Default,,0,0,0,,Huh?
+Dialogue: 0,0:17:56.90,0:17:59.14,Default,,0,0,0,,Horrible! Take it off! Take it off!
+Dialogue: 0,0:17:59.22,0:18:00.66,Default,,0,0,0,,Cover your eyes, woman!
+Dialogue: 0,0:18:00.74,0:18:02.46,Default,,0,0,0,,No! Put it back on! Put it back on!
+Dialogue: 0,0:18:04.34,0:18:05.94,Default,,0,0,0,,And I wish your wife's head was a melon.
+Dialogue: 0,0:18:06.38,0:18:07.82,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:18:08.70,0:18:11.82,Default,,0,0,0,,Now... I wish you would fly away\Nout of my sight.
+Dialogue: 0,0:18:14.42,0:18:20.22,Default,,0,0,0,,You dared to doubt the all-powerful\NBunny Warlock!
+Dialogue: 0,0:18:20.30,0:18:22.10,Default,,0,0,0,,I can't hold it any longer!
+Dialogue: 0,0:18:22.18,0:18:23.74,Default,,0,0,0,,Now, begone!
+Dialogue: 0,0:18:23.82,0:18:24.90,Default,,0,0,0,,[impact grunts]
+Dialogue: 0,0:18:26.02,0:18:27.66,Default,,0,0,0,,[chuckles away]
+Dialogue: 0,0:18:27.82,0:18:28.90,Default,,0,0,0,,He really is a wizard.
+Dialogue: 0,0:18:29.02,0:18:30.54,Default,,0,0,0,,Run, Margaret, run!
+Dialogue: 0,0:18:30.74,0:18:33.46,Default,,0,0,0,,[maniacal laughter]
+Dialogue: 0,0:18:33.78,0:18:35.54,Default,,0,0,0,,Mr. Dad's turning evil.
+Dialogue: 0,0:18:35.62,0:18:37.30,Default,,0,0,0,,Maybe it's time we told him the truth.
+Dialogue: 0,0:18:37.38,0:18:39.74,Default,,0,0,0,,But if we tell him the truth,\Nhe's gonna get upset,
+Dialogue: 0,0:18:39.82,0:18:40.90,Default,,0,0,0,,like when he was a boy.
+Dialogue: 0,0:18:40.98,0:18:42.58,Default,,0,0,0,,Ah, you're right.
+Dialogue: 0,0:18:43.10,0:18:43.98,Default,,0,0,0,,I know!
+Dialogue: 0,0:18:44.06,0:18:46.22,Default,,0,0,0,,We're gonna have to take the wand back!
+Dialogue: 0,0:18:49.90,0:18:52.42,Default,,0,0,0,,Is there nothing you can't do, Wanda?
+Dialogue: 0,0:18:52.50,0:18:56.74,Default,,0,0,0,,I think I finally understand\Nyour true power!
+Dialogue: 0,0:18:56.82,0:18:58.22,Default,,0,0,0,,I wish...
+Dialogue: 0,0:18:58.30,0:19:00.10,Default,,0,0,0,,I wish... I--
+Dialogue: 0,0:19:00.18,0:19:01.94,Default,,0,0,0,,[Gumball] This has gone on long enough.
+Dialogue: 0,0:19:03.66,0:19:05.42,Default,,0,0,0,,What are you doing here?
+Dialogue: 0,0:19:05.50,0:19:08.10,Default,,0,0,0,,This wand, it has made you evil.
+Dialogue: 0,0:19:08.18,0:19:09.90,Default,,0,0,0,,-We're taking it back.\N-Hmph.
+Dialogue: 0,0:19:09.98,0:19:14.26,Default,,0,0,0,,You think that you mere mortals\Nhave the power to challenge me?
+Dialogue: 0,0:19:14.34,0:19:18.54,Default,,0,0,0,,Come, take the wand if you dare.
+Dialogue: 0,0:19:22.14,0:19:23.62,Default,,0,0,0,,Slip-over spell!
+Dialogue: 0,0:19:23.70,0:19:25.02,Default,,0,0,0,,We've got to do it.
+Dialogue: 0,0:19:25.10,0:19:26.98,Default,,0,0,0,,It'll break his heart if he finds out.
+Dialogue: 0,0:19:28.26,0:19:30.14,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:19:30.22,0:19:31.82,Default,,0,0,0,,Can't you see what you've become?
+Dialogue: 0,0:19:31.90,0:19:33.94,Default,,0,0,0,,I can see perfectly clearly.
+Dialogue: 0,0:19:34.02,0:19:38.14,Default,,0,0,0,,I have become a master wizard!
+Dialogue: 0,0:19:42.46,0:19:43.46,Default,,0,0,0,,Slow-motion spell!
+Dialogue: 0,0:19:43.54,0:19:47.82,Default,,0,0,0,,It's power has overtaken you.
+Dialogue: 0,0:19:47.90,0:19:48.82,Default,,0,0,0,,Reverse spell!
+Dialogue: 0,0:19:48.90,0:19:50.86,Default,,0,0,0,,You overtaken has power it's!
+Dialogue: 0,0:19:50.94,0:19:52.30,Default,,0,0,0,,No, it's more like...
+Dialogue: 0,0:19:55.58,0:19:56.86,Default,,0,0,0,,Love spell!
+Dialogue: 0,0:20:04.22,0:20:05.06,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:20:10.06,0:20:10.90,Default,,0,0,0,,[nervous chuckles]
+Dialogue: 0,0:20:11.34,0:20:12.98,Default,,0,0,0,,Inside-out spell!
+Dialogue: 0,0:20:15.42,0:20:16.58,Default,,0,0,0,,Gross!
+Dialogue: 0,0:20:16.66,0:20:17.78,Default,,0,0,0,,Back-to-normal spell!
+Dialogue: 0,0:20:19.30,0:20:20.42,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:20:20.50,0:20:21.70,Default,,0,0,0,,Give us the wand!
+Dialogue: 0,0:20:21.78,0:20:22.82,Default,,0,0,0,,Never!
+Dialogue: 0,0:20:22.90,0:20:25.38,Default,,0,0,0,,I wish your face was his butt\Nand his butt was your face!
+Dialogue: 0,0:20:26.22,0:20:27.98,Default,,0,0,0,,-Really?\N-I wished it, didn't I?
+Dialogue: 0,0:20:33.70,0:20:37.50,Default,,0,0,0,,Now I wish that your butt was his face\Nand his face was your butt!
+Dialogue: 0,0:20:40.82,0:20:44.42,Default,,0,0,0,,I wish that your face was kissing his butt
+Dialogue: 0,0:20:44.50,0:20:46.74,Default,,0,0,0,,and his butt was kissing your face!
+Dialogue: 0,0:20:48.26,0:20:49.38,Default,,0,0,0,,This has got to stop.
+Dialogue: 0,0:20:52.02,0:20:53.30,Default,,0,0,0,,Dad!
+Dialogue: 0,0:20:53.38,0:20:54.90,Default,,0,0,0,,We've got something to tell you.
+Dialogue: 0,0:20:54.98,0:20:57.18,Default,,0,0,0,,What's going on? Why have you stopped?
+Dialogue: 0,0:20:58.18,0:20:59.62,Default,,0,0,0,,That wand's a fake.
+Dialogue: 0,0:20:59.74,0:21:02.54,Default,,0,0,0,,It's just a plastic toy,\Nfree from a cereal packet.
+Dialogue: 0,0:21:02.82,0:21:04.82,Default,,0,0,0,,[laughing dismissively]
+Dialogue: 0,0:21:04.94,0:21:06.10,Default,,0,0,0,,What nonsense!
+Dialogue: 0,0:21:06.18,0:21:10.30,Default,,0,0,0,,If that's true, how do you explain this?\NFlying spell!
+Dialogue: 0,0:21:11.14,0:21:12.26,Default,,0,0,0,,Ow!
+Dialogue: 0,0:21:14.90,0:21:16.14,Default,,0,0,0,,It was us.
+Dialogue: 0,0:21:16.26,0:21:18.58,Default,,0,0,0,,We've been making it happen\Nright from the start.
+Dialogue: 0,0:21:18.66,0:21:20.02,Default,,0,0,0,,I hope you're not mad at us.
+Dialogue: 0,0:21:20.10,0:21:24.50,Default,,0,0,0,,You mean, you two kids\Nspent the whole day making
+Dialogue: 0,0:21:24.58,0:21:26.62,Default,,0,0,0,,incredible wishes come true?
+Dialogue: 0,0:21:26.70,0:21:28.14,Default,,0,0,0,,You did that all for me?
+Dialogue: 0,0:21:28.22,0:21:29.46,Default,,0,0,0,,Of course!
+Dialogue: 0,0:21:29.54,0:21:33.26,Default,,0,0,0,,Even when I made\Nyour butt kiss his face and his face
+Dialogue: 0,0:21:33.34,0:21:35.90,Default,,0,0,0,,kiss your butt, you did that for me?
+Dialogue: 0,0:21:35.98,0:21:37.02,Default,,0,0,0,,Mm-hmm.
+Dialogue: 0,0:21:37.10,0:21:38.74,Default,,0,0,0,,Come here and give me a big hug.
+Dialogue: 0,0:21:43.26,0:21:44.46,Default,,0,0,0,,But hang on.
+Dialogue: 0,0:21:44.54,0:21:48.02,Default,,0,0,0,,If{\i1} you {\i0}were making my wishes come true,
+Dialogue: 0,0:21:48.10,0:21:52.70,Default,,0,0,0,,doesn't that mean that Wanda\Nthe Wonderful Wand of Wonder is a fraud?
+Dialogue: 0,0:21:52.78,0:21:54.02,Default,,0,0,0,,Uh...
+Dialogue: 0,0:21:54.10,0:21:55.02,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:21:55.50,0:21:57.10,Default,,0,0,0,,A fraud?
+Dialogue: 0,0:21:57.18,0:21:58.26,Default,,0,0,0,,[Gumball] Uh...
+Dialogue: 0,0:21:59.98,0:22:02.14,Default,,0,0,0,,[Richard] No!
+Dialogue: 0,0:22:07.42,0:22:13.10,Default,,0,0,0,,[laughing] It's mine!\NThe power is all mine!
+Dialogue: 0,0:22:13.98,0:22:15.90,Default,,0,0,0,,I wish you didn't have\Nthat ridiculous haircut.
+Dialogue: 0,0:22:17.14,0:22:18.18,Default,,0,0,0,,[groans]
+Dialogue: 0,0:22:19.06,0:22:20.42,Default,,0,0,0,,I wish I hadn't said that.
+Dialogue: 0,0:22:21.10,0:22:22.22,Default,,0,0,0,,[theme music playing]
